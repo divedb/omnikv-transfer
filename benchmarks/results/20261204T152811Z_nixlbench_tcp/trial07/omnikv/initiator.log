@@ -1,0 +1,53 @@
+Using address 127.0.0.1 port 12345 for ASIO runtime
+WARNING: Adjusting num_iter to 1008 to allow equal distribution to 1 threads
+WARNING: Adjusting warmup_iter to 112 to allow equal distribution to 1 threads
+Waiting for all processes to start... (expecting 2 total: 1 initiators and 1 targets)
+All processes are ready to proceed
+omnikv worker initiator: 1 DRAM buffer(s) of 268435456 bytes at 0x7fb8e3fff000
+omnikv worker initiator: data plane up, peer 'target'
+****************************************************************************************************************************************************************
+NIXLBench Configuration
+****************************************************************************************************************************************************************
+Runtime (--runtime_type=[ETCD,ASIO])                        : ASIO
+ASIO Address (--asio_address)                               : 127.0.0.1
+ASIO Port (--asio_port)                                     : 12345
+Worker type (--worker_type=[nixl,nvshmem,omnikv])           : omnikv
+Initiator seg type (--initiator_seg_type=[DRAM,VRAM])       : DRAM
+Target seg type (--target_seg_type=[DRAM,VRAM])             : DRAM
+Scheme (--scheme=[pairwise,manytoone,onetomany,tp])         : pairwise
+Mode (--mode=[SG,MG])                                       : SG
+Op type (--op_type=[READ,WRITE,QUERY])                      : WRITE
+Check consistency (--check_consistency=[0,1])               : 0
+Total buffer size (--total_buffer_size=N)                   : 268435456
+Num initiator dev (--num_initiator_dev=N)                   : 1
+Num target dev (--num_target_dev=N)                         : 1
+Start block size (--start_block_size=N)                     : 4096
+Max block size (--max_block_size=N)                         : 134217728
+Start batch size (--start_batch_size=N)                     : 1
+Max batch size (--max_batch_size=N)                         : 1
+Batch repeat (--batch_repeat=N)                             : 1
+Num iter (--num_iter=N)                                     : 1008
+Warmup iter (--warmup_iter=N)                               : 112
+Large block iter factor (--large_blk_iter_ftr=N)            : 16
+Num threads (--num_threads=N)                               : 1
+Use Device API (--use_device_api=[0,1])                     : 0
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Block Size (B)      Batch Size     B/W (GB/Sec)   Avg Lat. (us)  Avg Prep (us)  P99 Prep (us)  Avg Post (us)  P99 Post (us)  Avg Tx (us)    P99 Tx (us)    
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+4096                1              0.265175       15.4           1.0            1.0            2.4            4.0            13.0           17.0           
+8192                1              0.516645       15.9           0.0            0.0            2.4            5.0            13.5           18.0           
+16384               1              0.939852       17.4           0.0            0.0            2.6            4.0            14.8           20.0           
+32768               1              1.603716       20.4           0.0            0.0            2.6            5.0            17.8           23.0           
+65536               1              2.399226       27.3           0.0            0.0            2.4            5.0            24.8           28.0           
+131072              1              2.986316       43.9           0.0            0.0            2.4            4.0            41.5           51.0           
+262144              1              3.376539       77.6           0.0            0.0            2.4            5.0            75.2           83.0           
+524288              1              3.687300       142.2          0.0            0.0            2.4            5.0            139.7          160.0          
+1048576             1              3.590062       292.1          0.0            0.0            2.5            5.0            289.6          331.0          
+2097152             1              3.504525       598.4          0.0            0.0            2.5            6.0            595.8          618.0          
+4194304             1              3.373779       1243.2         0.0            0.0            3.0            6.0            1240.1         4437.0         
+8388608             1              3.539355       2370.1         0.0            0.0            3.1            6.0            2367.0         2551.0         
+16777216            1              3.470464       4834.3         0.0            0.0            3.0            6.0            4831.3         5081.0         
+33554432            1              3.224670       10405.5        0.0            0.0            2.6            10.0           10402.8        15624.0        
+67108864            1              3.167825       21184.5        0.0            0.0            2.1            13.0           21182.3        23453.0        
+134217728           1              3.076550       43626.0        0.0            0.0            2.9            13.0           43622.8        63121.0        

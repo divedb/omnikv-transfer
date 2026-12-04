@@ -1,0 +1,115 @@
+The Meson build system
+Version: 1.12.1
+Source dir: /home/gc/nixl/benchmark/nixlbench
+Build dir: /home/gc/nixl/benchmark/nixlbench/build-cpu
+Build type: native build
+Project name: nixlbench
+Project version: 1.6.0
+C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.38
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Library nixl found: YES
+Library nixl_build found: YES
+Library serdes found: YES
+WARNING: Could not detect CUDA Toolkit version for /nonexistent
+ERROR: CUDA target "targets/x86_64-linux" does not exist.
+Run-time dependency CUDA (modules: cudart, cuda) for cpp found: NO  (tried system)
+../home/gc/nixl/benchmark/nixlbench/meson.build:92: WARNING: CUDA not found. VRAM support will be disabled.
+Run-time dependency OpenMP found: YES 4.5
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Found CMake: /usr/bin/cmake (3.22.1)
+Run-time dependency etcd-cpp-api found: NO  (tried pkg-config and cmake)
+Run-time dependency gflags found: YES 2.2.2
+Run-time dependency asio found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency asio
+
+Executing subproject asio for machine: host 
+
+asio| Project name: asio
+asio| Project version: 1.38.2
+asio| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+asio| C++ linker for the host machine: c++ ld.bfd 2.38
+asio| Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+asio| Build targets in project: 0
+asio| Subproject asio finished.
+
+Dependency asio for host machine found: YES 1.38.2 (overridden)
+Run-time dependency tomlplusplus found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency tomlplusplus
+
+Executing subproject tomlplusplus for machine: host 
+
+tomlplusplus| DEPRECATION: Option "tomlplusplus:compile_library" is deprecated
+tomlplusplus| Project name: tomlplusplus
+tomlplusplus| Project version: 3.4.0
+tomlplusplus| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+tomlplusplus| C++ linker for the host machine: c++ ld.bfd 2.38
+tomlplusplus| Message: target cpu_family: x86_64
+tomlplusplus| Message: target cpu: x86_64
+tomlplusplus| Message: target system: linux
+tomlplusplus| Message: target endian: little
+tomlplusplus| Compiler for C++ supports arguments -ferror-limit=5: NO
+tomlplusplus| Compiler for C++ supports arguments -fmax-errors=5: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-unused-command-line-argument: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-reserved-macro-identifier: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-init-list-lifetime: YES
+tomlplusplus| Compiler for C++ supports arguments -fchar8_t: YES
+tomlplusplus| Compiler for C++ supports arguments /bigobj: NO
+tomlplusplus| Compiler for C++ supports arguments /Gy: NO
+tomlplusplus| Compiler for C++ supports arguments /GF: NO
+tomlplusplus| Compiler for C++ supports arguments /openmp-: NO
+tomlplusplus| Compiler for C++ supports arguments /permissive-: NO
+tomlplusplus| Compiler for C++ supports arguments /utf-8: NO
+tomlplusplus| Compiler for C++ supports arguments /volatile:iso: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:__cplusplus: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:inline: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:externConstexpr: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:preprocessor: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:throwingNew: NO
+tomlplusplus| Compiler for C++ supports arguments -D_HAS_EXCEPTIONS=1: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-c++98-compat: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-c++98-compat-pedantic: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-documentation: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-documentation-unknown-command: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-switch-enum: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-covered-switch-default: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-padded: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-float-equal: YES
+tomlplusplus| Compiler for C++ supports link arguments /OPT:REF,ICF=3: NO
+tomlplusplus| Compiler for C++ supports link arguments /INCREMENTAL:NO: NO
+tomlplusplus| Build targets in project: 0
+tomlplusplus| Subproject tomlplusplus finished.
+
+Dependency tomlplusplus for host machine found: YES 3.4.0 (overridden)
+Message: ETCD C++ client library not found. Disabling ETCD runtime.
+../home/gc/nixl/benchmark/nixlbench/meson.build:269: WARNING: Neither CUDA nor ROCm is enabled for this nixlbench build. VRAM support will be disabled.
+Program nvcc found: NO
+Message: NIXL Device API is unavailable because CUDA is unavailable.
+Run-time dependency dl found: YES
+Configuring config.h using configuration
+Build targets in project: 6
+
+nixlbench 1.6.0
+
+  Optional features
+    NIXL Device API     : NO
+    UCX GPU Device API  : NO
+    GPUNETIO Device API : NO
+    nvcc available      : NO
+    DOCA GPUNETIO found : NO
+
+  Subprojects (for host machine)
+    asio                : YES
+    tomlplusplus        : YES
+
+  User defined options
+    build_tests         : false
+    buildtype           : release
+    nixl_path           : /home/gc/deps/nixl
+    omnikv_transfer_path: /home/gc/omnikv-transfer
+    prefix              : /home/gc/deps/nixlbench
+    ucx_path            : /home/gc/deps/ucx
+    werror              : false
+
+Found ninja-1.13.2.git.kitware.jobserver-pipe-1 at /home/gc/deps/venv/bin/ninja

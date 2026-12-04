@@ -1,0 +1,16 @@
+START_BLOCK_SIZE=4096
+MAX_BLOCK_SIZE=134217728
+TOTAL_BUFFER_SIZE=268435456
+NUM_ITER=64
+WARMUP_ITER=16
+LARGE_BLK_ITER_FTR=16
+BATCH=1
+PIPELINE_DEPTH=1
+CHECK_CONSISTENCY=1
+UCX_TLS=tcp,cuda_copy
+INITIATOR_CPUS=8-10
+TARGET_CPUS=4-6
+ASIO_PORT=12345
+NIXLBENCH=/home/gc/nixl/benchmark/nixlbench/build-cpu/nixlbench
+TRIALS=1
+COMMON_ARGS=--runtime_type=ASIO --asio_address=127.0.0.1 --asio_port=12345 --initiator_seg_type=DRAM --target_seg_type=DRAM --scheme=pairwise --mode=SG --op_type=WRITE --start_block_size=4096 --max_block_size=134217728 --total_buffer_size=268435456 --start_batch_size=1 --max_batch_size=1 --batch_repeat=1 --num_iter=64 --warmup_iter=16 --large_blk_iter_ftr=16 --num_threads=1 --pipeline_depth=1 --check_consistency

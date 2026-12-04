@@ -1,0 +1,16 @@
+{
+  "trials": [
+    "trial01",
+    "trial02",
+    "trial03",
+    "trial04",
+    "trial05",
+    "trial06",
+    "trial07"
+  ],
+  "engines": [
+    "nixl",
+    "omnikv"
+  ],
+  "rows": 224
+}

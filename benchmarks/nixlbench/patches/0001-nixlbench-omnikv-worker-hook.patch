@@ -1,0 +1,212 @@
+diff --git a/meson.build b/meson.build
+index 5ea2979..8b57035 100644
+--- a/meson.build
++++ b/meson.build
+@@ -38,6 +38,10 @@ etcd_inc_path = get_option('etcd_inc_path')
+ etcd_lib_path = get_option('etcd_lib_path')
+ # NIXL
+ nixl_path = get_option('nixl_path')
++# omnikv-transfer worker: header-only library, located by its source tree.
++omnikv_transfer_path = get_option('omnikv_transfer_path')
++omnikv_available = omnikv_transfer_path != ''
++omnikv_inc = omnikv_available ? [include_directories(omnikv_transfer_path / 'include')] : []
+ # NVSHMEM
+ nvshmem_inc_path = get_option('nvshmem_inc_path')
+ nvshmem_lib_path = get_option('nvshmem_lib_path')
+@@ -413,6 +417,7 @@ configure_file(
+         'HAVE_CUDA_FABRIC': cuda_fabric_available ? '1' : '0',
+         'HAVE_CUDA_LOCALITY_DOMAIN': cuda_locality_domain_available ? '1' :'0',
+         'HAVE_RAW_CLI': raw_cli_available ? '1' : '0',
++        'HAVE_OMNIKV_TRANSFER': omnikv_available ? '1' : '0',
+     },
+     install: true,
+     install_dir: get_option('includedir') / 'nixlbench'
+@@ -502,7 +507,7 @@ if nvshmem_available
+         depends: [nixlbench_runtimes, utils_lib, worker_libs])
+ else
+     nixlbench_target = executable('nixlbench', 'src/main.cpp',
+-                include_directories: inc_dir,
++                include_directories: [inc_dir] + omnikv_inc,
+                 link_with: [nixlbench_runtimes, utils_lib, worker_libs],
+                 dependencies: deps,
+                 link_args: args,
+diff --git a/meson_options.txt b/meson_options.txt
+index 10ada96..6602c58 100644
+--- a/meson_options.txt
++++ b/meson_options.txt
+@@ -22,6 +22,8 @@ option('ucx_device_cuda_arch_list', type: 'string', value: 'auto',
+ option('etcd_inc_path', type: 'string', value: '', description: 'Path to ETCD C++ Client includes')
+ option('etcd_lib_path', type: 'string', value: '', description: 'Path to ETCD C++ Client library')
+ option('nixl_path', type: 'string', value: '/usr/local', description: 'Path to NiXL')
++option('omnikv_transfer_path', type: 'string', value: '',
++       description: 'Path to the omnikv-transfer source tree; builds the omnikv worker when set')
+ option('nvshmem_inc_path', type: 'string', value: '', description: 'Path to NVSHMEM include directory')
+ option('nvshmem_lib_path', type: 'string', value: '', description: 'Path to NVSHMEM library directory')
+ option('rocm_path', type: 'string', value: '', description: 'Path to ROCm installation; setting it requests ROCm/HIP support (empty = do not use ROCm)')
+diff --git a/src/main.cpp b/src/main.cpp
+index 4705866..8159810 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -28,6 +28,9 @@
+ #if HAVE_NVSHMEM && HAVE_CUDA
+ #include "worker/nvshmem/nvshmem_worker.h"
+ #endif
++#if HAVE_OMNIKV_TRANSFER
++#include "worker/omnikv/omnikv_worker.h"
++#endif
+ #include <unistd.h>
+ #include <memory>
+ #include <csignal>
+@@ -181,6 +184,14 @@ createWorker() {
+ #else
+         std::cerr << "NVSHMEM worker requested but NVSHMEM or CUDA is not available" << std::endl;
+         return nullptr;
++#endif
++    } else if (xferBenchConfig::worker_type == XFERBENCH_WORKER_OMNIKV) {
++#if HAVE_OMNIKV_TRANSFER
++        return std::make_unique<xferBenchOmnikvWorker>();
++#else
++        std::cerr << "omnikv worker requested but NIXLBench was built without "
++                     "-Domnikv_transfer_path=<omnikv-transfer source tree>" << std::endl;
++        return nullptr;
+ #endif
+     } else {
+         std::cerr << "Unsupported worker type: " << xferBenchConfig::worker_type << std::endl;
+diff --git a/src/utils/utils.cpp b/src/utils/utils.cpp
+index 6358684..9bd766b 100644
+--- a/src/utils/utils.cpp
++++ b/src/utils/utils.cpp
+@@ -34,7 +34,9 @@
+  * macro on GCC and breaks toml++ (TOML_HAS_ATTR(__noinline__)). */
+ #include <fcntl.h>
+ #include <filesystem>
++#include <fstream>
+ #include <gflags/gflags.h>
++#include <initializer_list>
+ #include <nixl.h>
+ 
+ #include "runtime/etcd/etcd_rt.h"
+@@ -143,7 +145,7 @@ NB_ARG_STRING(
+ NB_ARG_STRING(runtime_type,
+               XFERBENCH_RT_ETCD,
+               "Runtime type to use for communication [ETCD, ASIO]");
+-NB_ARG_STRING(worker_type, XFERBENCH_WORKER_NIXL, "Type of worker [nixl, nvshmem]");
++NB_ARG_STRING(worker_type, XFERBENCH_WORKER_NIXL, "Type of worker [nixl, nvshmem, omnikv]");
+ NB_ARG_STRING(backend,
+               XFERBENCH_BACKEND_UCX,
+               "Name of NIXL backend [UCX, GDS, GDS_MT, AIS, POSIX, GPUNETIO, MOONCAKE, HF3FS, OBJ, "
+@@ -1258,7 +1260,7 @@ xferBenchConfig::printConfig() {
+         printOption("ASIO Address (--asio_address) ", asio_address);
+         printOption("ASIO Port (--asio_port) ", std::to_string(asio_port));
+     }
+-    printOption("Worker type (--worker_type=[nixl,nvshmem])", worker_type);
++    printOption("Worker type (--worker_type=[nixl,nvshmem,omnikv])", worker_type);
+     if (worker_type == XFERBENCH_WORKER_NIXL) {
+         printOption(
+             "Backend "
+@@ -1923,6 +1925,8 @@ xferBenchUtils::printStats(bool is_target,
+         return;
+     }
+ 
++    dumpRawSamples(block_size, batch_size, stats);
++
+     double prepare_duration = stats.prepare_duration.avg();
+     double prepare_p99_duration = stats.prepare_duration.p99();
+     double post_duration = stats.post_duration.avg();
+@@ -1968,6 +1972,43 @@ xferBenchUtils::printStats(bool is_target,
+     }
+ }
+ 
++// NIXLBENCH_RAW_SAMPLES=<file> appends every sample that backs an aggregated
++// row to that file as CSV: block_size,batch_size,metric,index,microseconds.
++// Engine-neutral: it reads the same xferBenchStats the row was printed from,
++// and only after the timed loop has ended.
++void
++xferBenchUtils::dumpRawSamples(const size_t block_size,
++                               const size_t batch_size,
++                               const xferBenchStats &stats) {
++    static bool reported = false;
++    const char *path = std::getenv("NIXLBENCH_RAW_SAMPLES");
++    if (!path) {
++        return;
++    }
++
++    std::ofstream out(path, std::ios::app);
++    if (!out) {
++        if (!reported) {
++            std::cerr << "Cannot append raw samples to " << path << std::endl;
++            reported = true;
++        }
++        return;
++    }
++
++    const std::initializer_list<std::pair<const char *, const xferMetricStats *>> metrics = {
++        {"total_duration", &stats.total_duration},
++        {"prepare_duration", &stats.prepare_duration},
++        {"post_duration", &stats.post_duration},
++        {"transfer_duration", &stats.transfer_duration}};
++    for (const auto &metric: metrics) {
++        size_t index = 0;
++        for (const double value: metric.second->values()) {
++            out << block_size << ',' << batch_size << ',' << metric.first << ',' << index++ << ','
++                << value << '\n';
++        }
++    }
++}
++
+ bool
+ xferBenchUtils::debugEnabled() {
+     static const bool enabled = [] {
+diff --git a/src/utils/utils.h b/src/utils/utils.h
+index d577858..897611c 100644
+--- a/src/utils/utils.h
++++ b/src/utils/utils.h
+@@ -156,6 +156,7 @@
+ // Worker types
+ #define XFERBENCH_WORKER_NIXL "nixl"
+ #define XFERBENCH_WORKER_NVSHMEM "nvshmem"
++#define XFERBENCH_WORKER_OMNIKV "omnikv"
+ 
+ // Randomization location modes
+ #define XFERBENCH_RANDOMIZE_LOCATION_MODE_NONE "none"
+@@ -388,6 +389,12 @@ public:
+     void
+     clear();
+ 
++    // Every sample in insertion order, for offline analysis of a run.
++    const std::vector<double> &
++    values() const {
++        return samples;
++    }
++
+ private:
+     std::vector<double> samples;
+ };
+@@ -499,6 +506,9 @@ public:
+     printStatsHeader();
+     static void
+     printStats(bool is_target, size_t block_size, size_t batch_size, xferBenchStats stats);
++    // NIXLBENCH_RAW_SAMPLES=<file>: append the samples behind a stats row as CSV.
++    static void
++    dumpRawSamples(size_t block_size, size_t batch_size, const xferBenchStats &stats);
+ };
+ 
+ #endif
+diff --git a/src/worker/meson.build b/src/worker/meson.build
+index ed4016c..039e767 100644
+--- a/src/worker/meson.build
++++ b/src/worker/meson.build
+@@ -46,9 +46,13 @@ worker_dep = declare_dependency(
+ # Include subdirectories
+ subdir('nixl')
+ subdir('nvshmem')
++subdir('omnikv')
+ 
+ # Combine all worker libraries
+ worker_libs = [worker_lib, nixl_worker_lib]
+ if nvshmem_available
+   worker_libs += [nvshmem_worker_lib]
+ endif
++if omnikv_available
++  worker_libs += [omnikv_worker_lib]
++endif

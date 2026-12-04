@@ -1,0 +1,74 @@
+Internal ctest changing into directory: /home/gc/omnikv-transfer/build-release
+Test project /home/gc/omnikv-transfer/build-release
+      Start  1: StorageKindTest.ToStringIsStable
+ 1/34 Test  #1: StorageKindTest.ToStringIsStable .........................   Passed    0.00 sec
+      Start  2: StorageLocationTest.EqualityCoversKindAndIndex
+ 2/34 Test  #2: StorageLocationTest.EqualityCoversKindAndIndex ...........   Passed    0.00 sec
+      Start  3: StorageTraitsTest.Defaults
+ 3/34 Test  #3: StorageTraitsTest.Defaults ...............................   Passed    0.00 sec
+      Start  4: StatusTest.DefaultIsOk
+ 4/34 Test  #4: StatusTest.DefaultIsOk ...................................   Passed    0.00 sec
+      Start  5: StatusTest.ErrorCarriesCodeAndMessage
+ 5/34 Test  #5: StatusTest.ErrorCarriesCodeAndMessage ....................   Passed    0.00 sec
+      Start  6: StatusTest.ErrorWithoutMessageOmitsSuffix
+ 6/34 Test  #6: StatusTest.ErrorWithoutMessageOmitsSuffix ................   Passed    0.00 sec
+      Start  7: RegionTest.CpuRegionBasics
+ 7/34 Test  #7: RegionTest.CpuRegionBasics ...............................   Passed    0.00 sec
+      Start  8: RegionTest.GpuRegionHasNoHostView
+ 8/34 Test  #8: RegionTest.GpuRegionHasNoHostView ........................   Passed    0.00 sec
+      Start  9: RegionTest.FileRegionSliceAdvancesOffset
+ 9/34 Test  #9: RegionTest.FileRegionSliceAdvancesOffset .................   Passed    0.00 sec
+      Start 10: RegionTest.RemoteRegionBasics
+10/34 Test #10: RegionTest.RemoteRegionBasics ............................   Passed    0.00 sec
+      Start 11: BufferTest.EmptyByDefault
+11/34 Test #11: BufferTest.EmptyByDefault ................................   Passed    0.00 sec
+      Start 12: BufferTest.ReleasesOnceOnDestruction
+12/34 Test #12: BufferTest.ReleasesOnceOnDestruction .....................   Passed    0.00 sec
+      Start 13: BufferTest.MoveTransfersOwnership
+13/34 Test #13: BufferTest.MoveTransfersOwnership ........................   Passed    0.00 sec
+      Start 14: CpuRegionProviderTest.LocationAndTraits
+14/34 Test #14: CpuRegionProviderTest.LocationAndTraits ..................   Passed    0.00 sec
+      Start 15: CpuRegionProviderTest.AllocateHonorsSizeAndAlignment
+15/34 Test #15: CpuRegionProviderTest.AllocateHonorsSizeAndAlignment .....   Passed    0.00 sec
+      Start 16: CpuRegionProviderTest.RejectsInvalidRequests
+16/34 Test #16: CpuRegionProviderTest.RejectsInvalidRequests .............   Passed    0.00 sec
+      Start 17: FileHandleTest.OpenCreatesWritableFile
+17/34 Test #17: FileHandleTest.OpenCreatesWritableFile ...................   Passed    0.00 sec
+      Start 18: FileHandleTest.OpenMissingReadOnlyFileFails
+18/34 Test #18: FileHandleTest.OpenMissingReadOnlyFileFails ..............   Passed    0.00 sec
+      Start 19: FileHandleTest.RegionCarriesDescriptorAndOffset
+19/34 Test #19: FileHandleTest.RegionCarriesDescriptorAndOffset ..........   Passed    0.00 sec
+      Start 20: FileHandleTest.RegionOffsetsAddressRealBytes
+20/34 Test #20: FileHandleTest.RegionOffsetsAddressRealBytes .............   Passed    0.00 sec
+      Start 21: FileHandleTest.MoveTransfersOwnership
+21/34 Test #21: FileHandleTest.MoveTransfersOwnership ....................   Passed    0.00 sec
+      Start 22: TransferFutureTest.EmptyFutureIsCompleteAndInvalid
+22/34 Test #22: TransferFutureTest.EmptyFutureIsCompleteAndInvalid .......   Passed    0.00 sec
+      Start 23: TransferFutureTest.ImmediateFutureReportsItsStatus
+23/34 Test #23: TransferFutureTest.ImmediateFutureReportsItsStatus .......   Passed    0.00 sec
+      Start 24: TransferFutureTest.ImmediateOkFuture
+24/34 Test #24: TransferFutureTest.ImmediateOkFuture .....................   Passed    0.00 sec
+      Start 25: TransferFutureTest.CopiesShareOutcome
+25/34 Test #25: TransferFutureTest.CopiesShareOutcome ....................   Passed    0.00 sec
+      Start 26: TransferEngineTest.DirectCpuToCpuMemcpy
+26/34 Test #26: TransferEngineTest.DirectCpuToCpuMemcpy ..................   Passed    0.00 sec
+      Start 27: TransferEngineTest.FileRoundTripThroughDirectPaths
+27/34 Test #27: TransferEngineTest.FileRoundTripThroughDirectPaths .......   Passed    0.00 sec
+      Start 28: TransferEngineTest.PivotFileToFileViaCpuBounce
+28/34 Test #28: TransferEngineTest.PivotFileToFileViaCpuBounce ...........   Passed    0.00 sec
+      Start 29: TransferEngineTest.BatchSubmit
+29/34 Test #29: TransferEngineTest.BatchSubmit ...........................   Passed    0.00 sec
+      Start 30: TransferEngineTest.SubmitValidation
+30/34 Test #30: TransferEngineTest.SubmitValidation ......................   Passed    0.00 sec
+      Start 31: TransferEngineTest.ManyBatchesInFlightBeforeGet
+31/34 Test #31: TransferEngineTest.ManyBatchesInFlightBeforeGet ..........   Passed    0.00 sec
+      Start 32: TransferEngineTest.ConcurrentSubmitFromMultipleThreads
+32/34 Test #32: TransferEngineTest.ConcurrentSubmitFromMultipleThreads ...   Passed    0.00 sec
+      Start 33: TransferEngineTest.DestructorDrainsInFlightBatches
+33/34 Test #33: TransferEngineTest.DestructorDrainsInFlightBatches .......   Passed    0.00 sec
+      Start 34: TcpTransportTest.PushesBytesIntoTheRemoteWindow
+34/34 Test #34: TcpTransportTest.PushesBytesIntoTheRemoteWindow ..........   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 34
+
+Total Test time (real) =   0.08 sec

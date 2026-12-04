@@ -1,0 +1,50 @@
+[
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/utils/libutils.a.p -Isrc/utils -I../src/utils -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -fopenmp -MD -MQ src/utils/libutils.a.p/neuron.cpp.o -MF src/utils/libutils.a.p/neuron.cpp.o.d -o src/utils/libutils.a.p/neuron.cpp.o -c ../src/utils/neuron.cpp",
+    "file": "../src/utils/neuron.cpp",
+    "output": "src/utils/libutils.a.p/neuron.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/utils/libutils.a.p -Isrc/utils -I../src/utils -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -fopenmp -MD -MQ src/utils/libutils.a.p/utils.cpp.o -MF src/utils/libutils.a.p/utils.cpp.o.d -o src/utils/libutils.a.p/utils.cpp.o -c ../src/utils/utils.cpp",
+    "file": "../src/utils/utils.cpp",
+    "output": "src/utils/libutils.a.p/utils.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/runtime/libruntime.a.p -Isrc/runtime -I../src/runtime -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -MD -MQ src/runtime/libruntime.a.p/runtime.cpp.o -MF src/runtime/libruntime.a.p/runtime.cpp.o.d -o src/runtime/libruntime.a.p/runtime.cpp.o -c ../src/runtime/runtime.cpp",
+    "file": "../src/runtime/runtime.cpp",
+    "output": "src/runtime/libruntime.a.p/runtime.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/worker/libworker.a.p -Isrc/worker -I../src/worker -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -fopenmp -MD -MQ src/worker/libworker.a.p/worker.cpp.o -MF src/worker/libworker.a.p/worker.cpp.o.d -o src/worker/libworker.a.p/worker.cpp.o -c ../src/worker/worker.cpp",
+    "file": "../src/worker/worker.cpp",
+    "output": "src/worker/libworker.a.p/worker.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/worker/nixl/libnixl_worker.a.p -Isrc/worker/nixl -I../src/worker/nixl -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -fopenmp -MD -MQ src/worker/nixl/libnixl_worker.a.p/nixl_worker.cpp.o -MF src/worker/nixl/libnixl_worker.a.p/nixl_worker.cpp.o.d -o src/worker/nixl/libnixl_worker.a.p/nixl_worker.cpp.o -c ../src/worker/nixl/nixl_worker.cpp",
+    "file": "../src/worker/nixl/nixl_worker.cpp",
+    "output": "src/worker/nixl/libnixl_worker.a.p/nixl_worker.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/worker/nixl/libnixl_worker.a.p -Isrc/worker/nixl -I../src/worker/nixl -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -fopenmp -MD -MQ src/worker/nixl/libnixl_worker.a.p/nixl_mem_region.cpp.o -MF src/worker/nixl/libnixl_worker.a.p/nixl_mem_region.cpp.o.d -o src/worker/nixl/libnixl_worker.a.p/nixl_mem_region.cpp.o -c ../src/worker/nixl/nixl_mem_region.cpp",
+    "file": "../src/worker/nixl/nixl_mem_region.cpp",
+    "output": "src/worker/nixl/libnixl_worker.a.p/nixl_mem_region.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Isrc/worker/omnikv/libomnikvWorker.a.p -Isrc/worker/omnikv -I../src/worker/omnikv -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -I/home/gc/omnikv-transfer/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -I../subprojects/asio-1.38.2/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fPIC -fopenmp -MD -MQ src/worker/omnikv/libomnikvWorker.a.p/omnikv_worker.cpp.o -MF src/worker/omnikv/libomnikvWorker.a.p/omnikv_worker.cpp.o.d -o src/worker/omnikv/libomnikvWorker.a.p/omnikv_worker.cpp.o -c ../src/worker/omnikv/omnikv_worker.cpp",
+    "file": "../src/worker/omnikv/omnikv_worker.cpp",
+    "output": "src/worker/omnikv/libomnikvWorker.a.p/omnikv_worker.cpp.o"
+  },
+  {
+    "directory": "/home/gc/nixl/benchmark/nixlbench/build-cpu",
+    "command": "c++ -Inixlbench.p -I. -I.. -Isrc -I../src -I/home/gc/deps/nixl/include -I/home/gc/omnikv-transfer/include -Isubprojects/tomlplusplus-3.4.0/include -I../subprojects/tomlplusplus-3.4.0/include -I../subprojects/asio-1.38.2/include -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++20 -O3 -fopenmp -MD -MQ nixlbench.p/src_main.cpp.o -MF nixlbench.p/src_main.cpp.o.d -o nixlbench.p/src_main.cpp.o -c ../src/main.cpp",
+    "file": "../src/main.cpp",
+    "output": "nixlbench.p/src_main.cpp.o"
+  }
+]

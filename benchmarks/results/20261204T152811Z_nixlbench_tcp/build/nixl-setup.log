@@ -1,0 +1,337 @@
+The Meson build system
+Version: 1.12.1
+Source dir: /home/gc/nixl
+Build dir: /home/gc/nixl/build-cpu
+Build type: native build
+Project name: nixl
+Project version: 1.6.0
+C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.38
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Message: Building only selected plugins: UCX
+Library dl found: YES
+Library rt found: YES
+Run-time dependency threads found: YES
+Compiler for C++ supports arguments -Wno-error=maybe-uninitialized: YES 
+Compiler for C++ supports arguments -Wno-maybe-uninitialized: YES 
+Library aio found: NO
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Found CMake: /usr/bin/cmake (3.22.1)
+Run-time dependency liburing found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency liburing
+
+Executing subproject liburing for machine: host 
+
+liburing| Project name: liburing
+liburing| Project version: 2.14
+liburing| C compiler for the host machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+liburing| C linker for the host machine: cc ld.bfd 2.38
+liburing| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+liburing| C++ linker for the host machine: c++ ld.bfd 2.38
+liburing| Dependency threads for host machine found: YES unknown (cached)
+liburing| Compiler for C supports arguments -Wstringop-overflow: YES
+liburing| Compiler for C supports arguments -Warray-bounds: YES
+liburing| Checking for type "__kernel_rwf_t" : YES
+liburing| Checking whether type "struct __kernel_timespec" has members "tv_sec", "tv_nsec" : YES
+liburing| Checking if "open_how" compiles: YES
+liburing| Checking if "statx" compiles: YES
+liburing| Checking if "glibc_statx" compiles: YES
+liburing| Checking if "C++" compiles: YES
+liburing| Checking for type "ucontext_t" : YES
+liburing| Checking for function "makecontext" : YES
+liburing| Checking for type "struct nvme_uring_cmd" : NO
+liburing| Checking if "Has memfd_create" compiles: NO
+liburing| Checking if "Has futexv" compiles: NO
+liburing| Checking if "Has ublk header" compiles: NO
+liburing| Has header "sys/fanotify.h" : YES
+liburing| Configuring config-host.h using configuration
+liburing| Header "linux/blkdev.h" has symbol "BLOCK_URING_CMD_DISCARD" : NO
+liburing| Configuring compat.h using configuration
+liburing| Configuring io_uring_version.h using configuration
+liburing| Build targets in project: 1
+liburing| Subproject liburing finished.
+
+Dependency liburing for host machine found: YES 2.14 (overridden)
+Header "liburing.h" has symbol "io_uring_queue_init_params" : YES 
+Checking for function "aio_cancel" with dependency -lrt: YES 
+Run-time dependency cuobjclient-13.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency cuobjclient-13.3 found: NO  (tried pkg-config and cmake)
+Run-time dependency cuobjclient-13.2 found: NO  (tried pkg-config and cmake)
+Run-time dependency cuobjclient-13.1 found: NO  (tried pkg-config and cmake)
+meson.build:184: WARNING: cuObjClient not found: the OBJ plugin will be built WITHOUT cuObject RDMA acceleration. Searched pkg-config modules: cuobjclient-13.4, cuobjclient-13.3, cuobjclient-13.2, cuobjclient-13.1. Install the libcuobjclient development package, which provides cuobjclient-<version>.pc, and make sure pkg-config can find it (PKG_CONFIG_PATH).
+Run-time dependency absl_base found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_log found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_log_initialize found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_flat_hash_map found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_status found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_statusor found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_strings found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_synchronization found: NO  (tried pkg-config and cmake)
+Run-time dependency absl_time found: NO  (tried pkg-config and cmake)
+Message: System Abseil missing required components; using subproject fallback
+
+Executing subproject abseil-cpp for machine: host 
+
+abseil-cpp| Project name: abseil-cpp
+abseil-cpp| Project version: 20250814.1
+abseil-cpp| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+abseil-cpp| C++ linker for the host machine: c++ ld.bfd 2.38
+abseil-cpp| Compiler for C++ supports arguments /DNOMINMAX: NO
+abseil-cpp| Compiler for C++ supports arguments -Wcast-qual: YES
+abseil-cpp| Compiler for C++ supports arguments -Wconversion-null: YES
+abseil-cpp| Compiler for C++ supports arguments -Wmissing-declarations: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-comma: NO
+abseil-cpp| Compiler for C++ supports arguments -Wno-conversion: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-double-promotion: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-float-promotion: NO
+abseil-cpp| Compiler for C++ supports arguments -Wno-format-literal: NO
+abseil-cpp| Compiler for C++ supports arguments -Wno-gcc-compat: NO
+abseil-cpp| Compiler for C++ supports arguments -Wno-old-style-cast: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-packed: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-padded: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-pedantic: YES
+abseil-cpp| Compiler for C++ supports arguments -Wno-range-loop-analysis: NO
+abseil-cpp| Compiler for C++ supports arguments -Wno-sign-compare: YES
+abseil-cpp| Compiler for C++ supports arguments -Woverlength-strings: YES
+abseil-cpp| Compiler for C++ supports arguments -Wpointer-arith: YES
+abseil-cpp| Compiler for C++ supports arguments -Wswitch-enums: NO
+abseil-cpp| Compiler for C++ supports arguments -Wunused-local-typedefs: YES
+abseil-cpp| Compiler for C++ supports arguments -Wunused-result: YES
+abseil-cpp| Compiler for C++ supports arguments -Wvarargs: YES
+abseil-cpp| Compiler for C++ supports arguments -Wvla: YES
+abseil-cpp| Compiler for C++ supports arguments -Wwrite-strings: YES
+abseil-cpp| Compiler for C++ supports arguments -maes: YES
+abseil-cpp| Compiler for C++ supports arguments -msse4.1: YES
+abseil-cpp| Checking if "atomic builtins" links: YES
+abseil-cpp| Dependency threads for host machine found: YES unknown (cached)
+abseil-cpp| Run-time dependency appleframeworks found: NO  (tried framework)
+abseil-cpp| Build targets in project: 15
+abseil-cpp| Subproject abseil-cpp finished.
+
+Run-time dependency taskflow found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency taskflow
+
+Executing subproject taskflow for machine: host 
+
+taskflow| Project name: taskflow
+taskflow| Project version: 3.10.0
+taskflow| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+taskflow| C++ linker for the host machine: c++ ld.bfd 2.38
+taskflow| Build targets in project: 15
+taskflow| Subproject taskflow finished.
+
+Dependency taskflow for host machine from subproject subprojects/taskflow found: YES 3.10.0
+WARNING: Could not detect CUDA Toolkit version for /nonexistent
+ERROR: CUDA target "targets/x86_64-linux" does not exist.
+Run-time dependency CUDA (modules: cudart, cuda) for cpp found: NO  (tried system)
+WARNING: You should add the boolean check kwarg to the run_command call.
+         It currently defaults to false,
+         but it will default to true in meson 2.0.
+         See also: https://github.com/mesonbuild/meson/issues/9300
+meson.build:352: WARNING: CUDA not found. UCX backend will be built without CUDA support, and some plugins will be disabled.
+Run-time dependency etcd-cpp-api found: NO  (tried pkg-config and cmake)
+Message: ETCD CPP API library not found, will disable etcd support
+Header "ucp/api/ucp.h" has symbol "UCP_ERR_HANDLING_MODE_FAILOVER" : YES 
+Message: UCX error-handling failover: true
+Run-time dependency libfabric found: NO  (tried pkg-config and cmake)
+Run-time dependency doca-kv found: NO  (tried pkg-config and cmake)
+Run-time dependency doca-common found: NO  (tried pkg-config and cmake)
+Run-time dependency libb2 found: NO  (tried pkg-config and cmake)
+Library b2 found: NO
+Program nvcc found: NO
+Checking for type "ucp_dt_local_sgl_t" : YES 
+meson.build:629: WARNING: nixl::trace: nvtx requested but CUDA not found; NVTX backend disabled
+Program python3 found: YES (/home/gc/deps/venv/bin/python3)
+Run-time dependency tomlplusplus found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency tomlplusplus
+
+Executing subproject tomlplusplus for machine: host 
+
+tomlplusplus| DEPRECATION: Option "tomlplusplus:compile_library" is deprecated
+tomlplusplus| Project name: tomlplusplus
+tomlplusplus| Project version: 3.4.0
+tomlplusplus| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+tomlplusplus| C++ linker for the host machine: c++ ld.bfd 2.38
+tomlplusplus| Message: target cpu_family: x86_64
+tomlplusplus| Message: target cpu: x86_64
+tomlplusplus| Message: target system: linux
+tomlplusplus| Message: target endian: little
+tomlplusplus| Compiler for C++ supports arguments -ferror-limit=5: NO
+tomlplusplus| Compiler for C++ supports arguments -fmax-errors=5: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-unused-command-line-argument: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-reserved-macro-identifier: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-init-list-lifetime: YES
+tomlplusplus| Compiler for C++ supports arguments -fchar8_t: YES
+tomlplusplus| Compiler for C++ supports arguments /bigobj: NO
+tomlplusplus| Compiler for C++ supports arguments /Gy: NO
+tomlplusplus| Compiler for C++ supports arguments /GF: NO
+tomlplusplus| Compiler for C++ supports arguments /openmp-: NO
+tomlplusplus| Compiler for C++ supports arguments /permissive-: NO
+tomlplusplus| Compiler for C++ supports arguments /utf-8: NO
+tomlplusplus| Compiler for C++ supports arguments /volatile:iso: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:__cplusplus: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:inline: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:externConstexpr: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:preprocessor: NO
+tomlplusplus| Compiler for C++ supports arguments /Zc:throwingNew: NO
+tomlplusplus| Compiler for C++ supports arguments -D_HAS_EXCEPTIONS=1: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-c++98-compat: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-c++98-compat-pedantic: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-documentation: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-documentation-unknown-command: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-switch-enum: YES
+tomlplusplus| Compiler for C++ supports arguments -Wno-covered-switch-default: NO
+tomlplusplus| Compiler for C++ supports arguments -Wno-padded: YES (cached)
+tomlplusplus| Compiler for C++ supports arguments -Wno-float-equal: YES
+tomlplusplus| Compiler for C++ supports link arguments /OPT:REF,ICF=3: NO
+tomlplusplus| Compiler for C++ supports link arguments /INCREMENTAL:NO: NO
+tomlplusplus| Build targets in project: 15
+tomlplusplus| Subproject tomlplusplus finished.
+
+Dependency tomlplusplus for host machine found: YES 3.4.0 (overridden)
+Run-time dependency asio found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency asio
+
+Executing subproject asio for machine: host 
+
+asio| Project name: asio
+asio| Project version: 1.38.2
+asio| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+asio| C++ linker for the host machine: c++ ld.bfd 2.38
+asio| Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+asio| Build targets in project: 15
+asio| Subproject asio finished.
+
+Dependency asio for host machine found: YES 1.38.2 (overridden)
+Run-time dependency aws-cpp-sdk-s3 found: NO  (tried pkg-config and cmake)
+Run-time dependency aws-cpp-sdk-s3-crt found: NO  (tried pkg-config and cmake)
+Run-time dependency aws-cpp-sdk-core found: NO  (tried pkg-config and cmake)
+src/utils/object/meson.build:107: WARNING: AWS SDK dependencies not found, skipping obj_utils library build
+Run-time dependency dl found: YES
+Library transfer_engine found: NO
+Library uccl_p2p found: NO
+Library hf3fs_api_shared found: NO
+Library gusli_clnt found: NO
+
+Executing subproject prometheus-cpp method cmake for machine: host 
+
+
+| Configuring the build directory with CMake version 3.22.1
+| Running CMake with: -G Ninja -DCMAKE_MAKE_PROGRAM=/home/gc/deps/venv/bin/ninja -DCMAKE_INSTALL_PREFIX=/home/gc/deps/nixl -DCMAKE_INSTALL_LIBDIR=lib/x86_64-linux-gnu -DENABLE_PULL=ON -DENABLE_PUSH=OFF -DENABLE_COMPRESSION=OFF -DENABLE_TESTING=OFF -DUSE_THIRDPARTY_LIBRARIES=ON -DBUILD_SHARED_LIBS=ON -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_LINK_DEPENDS_USE_LINKER=OFF -DCMAKE_C_FLAGS=-Wno-unused-but-set-variable -DCMAKE_CXX_FLAGS=-Wno-unused-but-set-variable -DCMAKE_BUILD_TYPE=Release
+| - build directory:          /home/gc/nixl/build-cpu/subprojects/prometheus-cpp/__CMake_build
+| - source directory:         /home/gc/nixl/subprojects/prometheus-cpp
+| - toolchain file:           /home/gc/nixl/build-cpu/subprojects/prometheus-cpp/__CMake_build/CMakeMesonToolchainFile.cmake
+| - preload file:             /home/gc/deps/venv/lib/python3.12/site-packages/mesonbuild/cmake/data/preload.cmake
+| - trace args:               --trace-expand --trace-format=json-v1 --no-warn-unused-cli --trace-redirect=cmake_trace.txt
+| - disabled policy warnings: [CMP0025, CMP0047, CMP0056, CMP0060, CMP0065, CMP0066, CMP0067, CMP0082, CMP0089, CMP0102]
+
+| Running with expanded trace output on.
+| Not searching for unused variables given on the command line.
+| Trace will be written to cmake_trace.txt
+| -- The C compiler identification is GNU 11.4.0
+| -- The CXX compiler identification is GNU 11.4.0
+| -- Detecting C compiler ABI info
+| -- Detecting C compiler ABI info - done
+| -- Check for working C compiler: /usr/bin/cc - skipped
+| -- Detecting C compile features
+| -- Detecting C compile features - done
+| -- Detecting CXX compiler ABI info
+| -- Detecting CXX compiler ABI info - done
+| -- Check for working CXX compiler: /usr/bin/c++ - skipped
+| -- Detecting CXX compile features
+| -- Detecting CXX compile features - done
+| -- Looking for pthread.h
+| -- Looking for pthread.h - found
+| -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+| -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+| -- Found Threads: TRUE
+| -- Performing Test HAVE_CXX_ATOMICS_WITHOUT_LIB
+| -- Performing Test HAVE_CXX_ATOMICS_WITHOUT_LIB - Success
+| -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+| -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+| -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+| -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+| -- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+| -- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+| -- The following features have been enabled:
+
+| * Pull, support for pulling metrics
+| * pkg-config, generate pkg-config files
+
+| -- The following OPTIONAL packages have been found:
+
+| * Threads
+
+| -- The following REQUIRED packages have been found:
+
+| * civetweb-3rdparty
+
+| -- The following features have been disabled:
+
+| * Push, support for pushing metrics to a push-gateway
+| * Compression, support for zlib compression of metrics
+| * IYWU, include-what-you-use
+
+| -- Configuring done
+| -- Generating done
+| -- Build files have been written to: /home/gc/nixl/build-cpu/subprojects/prometheus-cpp/__CMake_build
+
+prometheus-cpp| CMake configuration: SUCCEEDED
+prometheus-cpp| CMake project prometheus-cpp 1.3.0 has 4 build targets.
+prometheus-cpp| Generated Meson AST: /home/gc/nixl/build-cpu/subprojects/prometheus-cpp/meson.build
+prometheus-cpp| Project name: prometheus-cpp
+prometheus-cpp| Project version: 1.3.0
+prometheus-cpp| C compiler for the host machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+prometheus-cpp| C linker for the host machine: cc ld.bfd 2.38
+prometheus-cpp| C++ compiler for the host machine: c++ (gcc 11.4.0 "c++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+prometheus-cpp| C++ linker for the host machine: c++ ld.bfd 2.38
+prometheus-cpp| WARNING: extract_all_objects called without setting recursive
+prometheus-cpp| keyword argument. Meson currently defaults to
+prometheus-cpp| non-recursive to maintain backward compatibility but
+prometheus-cpp| the default will be changed in meson 2.0.
+
+prometheus-cpp| Build targets in project: 26
+prometheus-cpp| Subproject prometheus-cpp finished.
+
+Message: Building Prometheus multiprocess telemetry exporter plugin
+Run-time dependency doca-telemetry-exporter found: NO  (tried pkg-config and cmake)
+Run-time dependency doca-common found: NO  (tried pkg-config and cmake)
+Library transfer_engine found: NO
+Run-time dependency pybind11 found: YES 3.1.0
+Program python3 found: YES (/home/gc/deps/venv/bin/python3)
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Run-time dependency python found: YES 3.12
+Configuring pyproject.toml using configuration
+Program uv found: NO
+src/bindings/python/nixl-meta/meson.build:79: WARNING: uv not found, skipping meta package build
+Build targets in project: 41
+
+nixl 1.6.0
+
+  Dependencies
+    cuObject (OBJ plugin RDMA): DISABLED - cuobjclient not found
+    Abseil source             : subproject
+
+  Tracing
+    Tracing facade            : YES
+    NVTX backend plugin       : NO
+
+  Subprojects (for host machine)
+    abseil-cpp                : YES
+    asio                      : YES
+    liburing                  : YES
+    prometheus-cpp            : YES 1 warnings
+    taskflow                  : YES
+    tomlplusplus              : YES
+
+  User defined options
+    build_examples            : false
+    build_tests               : false
+    buildtype                 : release
+    enable_plugins            : UCX
+    prefix                    : /home/gc/deps/nixl
+    ucx_path                  : /home/gc/deps/ucx
+    werror                    : false
+
+Found ninja-1.13.2.git.kitware.jobserver-pipe-1 at /home/gc/deps/venv/bin/ninja

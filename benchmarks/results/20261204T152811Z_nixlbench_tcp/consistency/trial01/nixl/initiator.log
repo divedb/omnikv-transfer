@@ -1,0 +1,64 @@
+Using address 127.0.0.1 port 12345 for ASIO runtime
+Init nixl worker, dev all rank 0, type initiator, hostname autodl-container-08b111a452-18d0d0ae
+W1204 23:28:15.555081   22065 ucx_utils.cpp:897] nixlUcxContext initiator: 8 NVIDIA GPU(s) were detected, but UCX CUDA support was not found! GPU memory is not supported.
+[1796398095.554853] [autodl-container-08b111a452-18d0d0ae:22065:0]     ucp_context.c:1545 UCX  WARN  transport 'cuda_copy' is not available, please use one or more of: cma, mm, posix, self, shm, sm, sysv, tcp
+Waiting for all processes to start... (expecting 2 total: 1 initiators and 1 targets)
+All processes are ready to proceed
+****************************************************************************************************************************************************************
+NIXLBench Configuration
+****************************************************************************************************************************************************************
+Runtime (--runtime_type=[ETCD,ASIO])                        : ASIO
+ASIO Address (--asio_address)                               : 127.0.0.1
+ASIO Port (--asio_port)                                     : 12345
+Worker type (--worker_type=[nixl,nvshmem,omnikv])           : nixl
+Backend (--backend=[UCX,GDS,GDS_MT,AIS,POSIX,MOONCAKE,HF3FS,OBJ,REDIS,WQS,GUSLI,AZURE_BLOB,DOCA_MEMOS,DAOS]): UCX
+Enable pt (--enable_pt=[0,1])                               : 0
+Progress threads (--progress_threads=N)                     : 0
+Device list (--device_list=dev1,dev2,...)                   : all
+Enable VMM (--enable_vmm=[0,1])                             : 0
+VMM GPUDirect RDMA capable (--vmm_gdr_capable=[0,1])        : 1
+VMM locality domain (--use_localized=[-1,0,1])              : -1
+Recreate xfer each iteration (--recreate_xfer=[0,1])        : 0
+Re-register memory each iteration (--reregister_mem=[0,1])  : 0
+Prepared xfer (prep+make) (--prepared_xfer=[0,1])           : 0
+Pipeline depth (--pipeline_depth=N)                         : 1
+Use hugepages (--use_hugepages=[0,1])                       : 0
+Initiator seg type (--initiator_seg_type=[DRAM,VRAM])       : DRAM
+Target seg type (--target_seg_type=[DRAM,VRAM])             : DRAM
+Scheme (--scheme=[pairwise,manytoone,onetomany,tp])         : pairwise
+Mode (--mode=[SG,MG])                                       : SG
+Op type (--op_type=[READ,WRITE,QUERY])                      : WRITE
+Check consistency (--check_consistency=[0,1])               : 1
+Total buffer size (--total_buffer_size=N)                   : 268435456
+Num initiator dev (--num_initiator_dev=N)                   : 1
+Num target dev (--num_target_dev=N)                         : 1
+Start block size (--start_block_size=N)                     : 4096
+Max block size (--max_block_size=N)                         : 134217728
+Start batch size (--start_batch_size=N)                     : 1
+Max batch size (--max_batch_size=N)                         : 1
+Batch repeat (--batch_repeat=N)                             : 1
+Num iter (--num_iter=N)                                     : 64
+Warmup iter (--warmup_iter=N)                               : 16
+Large block iter factor (--large_blk_iter_ftr=N)            : 16
+Num threads (--num_threads=N)                               : 1
+Use Device API (--use_device_api=[0,1])                     : 0
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Block Size (B)      Batch Size     B/W (GB/Sec)   Avg Lat. (us)  Avg Prep (us)  P99 Prep (us)  Avg Post (us)  P99 Post (us)  Avg Tx (us)    P99 Tx (us)    
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+4096                1              0.157918       25.9           4.0            4.0            8.7            12.0           17.1           21.0           
+8192                1              0.305173       26.8           1.0            1.0            8.6            11.0           18.1           25.0           
+16384               1              0.602630       27.2           2.0            2.0            10.6           12.0           16.6           20.0           
+32768               1              0.988756       33.1           1.0            1.0            12.5           19.0           20.6           24.0           
+65536               1              1.558062       42.1           2.0            2.0            19.0           22.0           23.0           35.0           
+131072              1              2.535855       51.7           2.0            2.0            32.3           36.0           19.2           25.0           
+262144              1              3.444306       76.1           3.0            3.0            59.6           64.0           16.4           19.0           
+524288              1              4.210620       124.5          2.0            2.0            110.2          126.0          14.1           16.0           
+1048576             1              4.230795       247.8          3.0            3.0            235.3          244.0          12.4           14.0           
+2097152             1              4.080062       514.0          5.0            5.0            495.2          511.0          16.5           19.0           
+4194304             1              4.251702       986.5          3.0            3.0            967.5          994.0          17.0           18.0           
+8388608             1              4.210092       1992.5         3.0            3.0            1972.5         2062.0         18.0           19.0           
+16777216            1              4.089261       4102.8         5.0            5.0            4080.2         4149.0         19.0           24.0           
+33554432            1              4.003989       8380.2         8.0            8.0            8352.8         8509.0         22.8           29.0           
+67108864            1              4.061911       16521.5        8.0            8.0            16489.5        16858.0        27.2           30.0           
+134217728           1              3.931594       34138.2        9.0            9.0            34102.2        36748.0        30.0           33.0           
