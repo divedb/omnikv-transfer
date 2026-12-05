@@ -21,7 +21,7 @@ class TransferFuture {
   TransferFuture() = default;
 
   /// Blocks until the batch completes, then reports its outcome.
-  Status Get();
+  Status Get() const;
 
   /// Non-blocking completion check.
   bool Ready() const;
@@ -56,7 +56,7 @@ inline TransferFuture::TransferFuture(Status immediate)
   state_->done = true;
 }
 
-inline Status TransferFuture::Get() {
+inline Status TransferFuture::Get() const {
   if (!state_) return Status::Error(StatusCode::kInvalid, "empty future");
   std::unique_lock<std::mutex> lk(state_->mu);
   state_->cv.wait(lk, [this] { return state_->done; });

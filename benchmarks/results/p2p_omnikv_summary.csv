@@ -1,0 +1,7 @@
+impl,size_bytes,iterations,send_ms_median,send_gbps_median,round_ms_median,round_gbps_median
+omnikv,8192,10,0.2711,0.03,0.4097,0.02
+omnikv,65536,10,0.2733,0.24,0.4067,0.161
+omnikv,524288,10,0.2746,1.909,0.4654,1.126
+omnikv,4194304,10,2.0558,2.04,2.2517,1.863
+omnikv,33554432,10,14.5541,2.305,14.7669,2.272
+omnikv,134217728,4,56.7627,2.365,57.0918,2.351
