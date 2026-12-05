@@ -1,0 +1,206 @@
+NIXL (UCX/TCP), 4096 B (4 KiB) transfers, 262144 timed + 4096 warmup iterations
+B/W 0.169832 GB/s | Avg Lat 24.1 us | post 8.7 us | post->completion 15.4 us (p99 20.0 us)
+
+CPU accounting from 7.2 s of transfers (1.02 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+initiator    25895 yes      6850    1130    5720     6851      1.5     245        4       240   71342      0
+initiator    25898             0       0       0        0      0.0       8        8         0       7      0
+initiator    25899             0       0       0        0      0.0       0        0         0       0      0
+initiator    25900             0       0       0        0      0.0       0        0         0       0      0
+target       25904 yes      6960    1230    5730     6957      1.4     187        5       183   75255      0
+target       25915             0       0       0        0      0.0       0        0         0       0      0
+target       25933             0       0       0        0      0.0       7        7         0       7      0
+target       25934             0       0       0        0      0.0       0        0         0       0      0
+target       25935             0       0       0        0      0.0       2        2         0       0      0
+initiator: 6.85 CPU-s (1.13 user + 5.72 sys), 6.745 CPU-s per GiB, 95% of one CPU over the run; 12 voluntary + 240 involuntary context switches (0.0 per iteration)
+target: 6.96 CPU-s (1.23 user + 5.73 sys), 6.853 CPU-s per GiB, 96% of one CPU over the run; 14 voluntary + 183 involuntary context switches (0.0 per iteration)
+
+Sockets between the two processes other than the control connection (port 12345); change from first to last snapshot, final values in brackets
+  initiator  local port 43945    7 snapshots over 6.2 s: sent 0 B, received 0 B, 0 segs out, 0 segs in
+      cwnd           10
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      2
+      app_limited    True
+      rtt            0.013/0.007
+      minrtt         0.004
+      send           201649230769bps
+      delivery_rate  65536000000bps
+      pacing_rate    384798532104bps
+      lastsnd        6680
+      lastrcv        6672
+      lastack        6680
+      skmem          r=1289 rb=131072 t=0 tb=2626560 f=2807 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  initiator  local port 44011    7 snapshots over 6.2 s: sent 1029669234 B, received 4402395 B, 978222 segs out, 733732 segs in
+      cwnd           10
+      rcv_space      65754
+      rcv_ssthresh   65495
+      mss            65483
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      798724
+      busy           4476ms
+      app_limited    True
+      rtt            5.165/10.314
+      minrtt         0.002
+      rcv_rtt        85.796
+      send           1014257502bps
+      delivery_rate  261932000000bps
+      pacing_rate    2028220488bps
+      lastsnd        256
+      lastrcv        256
+      lastack        212
+      skmem          r=0 rb=2358342 t=0 tb=2626560 f=0 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  initiator  local port 49061   18 snapshots over 7.2 s: sent None B, received 0 B, 0 segs out, 0 segs in
+      cwnd           10
+      rcv_space      65483
+      rcv_ssthresh   65483
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      1
+      rtt            0.014/0.007
+      minrtt         0.014
+      send           187245714286bps
+      pacing_rate    374491428568bps
+      lastsnd        7868
+      lastrcv        7868
+      lastack        7868
+      skmem          r=1322 rb=131072 t=0 tb=2626560 f=2774 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  initiator  local port 58825    9 snapshots over 7.2 s: sent 0 B, received None B, 0 segs out, 0 segs in
+      cwnd           10
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      2
+      app_limited    True
+      rtt            0.007/0.004
+      minrtt         0.004
+      send           374491428571bps
+      delivery_rate  65536000000bps
+      pacing_rate    699050666664bps
+      lastsnd        7864
+      lastrcv        7864
+      lastack        7864
+      skmem          r=0 rb=131072 t=0 tb=2626560 f=0 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  initiator  local port 59609    9 snapshots over 7.2 s: sent 0 B, received None B, 0 segs out, 0 segs in
+      cwnd           10
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      2
+      app_limited    True
+      rtt            0.018/0.01
+      minrtt         0.004
+      send           145635555556bps
+      delivery_rate  65536000000bps
+      pacing_rate    291271111104bps
+      lastsnd        7868
+      lastrcv        7868
+      lastack        7868
+      skmem          r=0 rb=131072 t=0 tb=2626560 f=0 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  target     local port 33025    7 snapshots over 6.2 s: sent 0 B, received 0 B, 0 segs out, 0 segs in
+      cwnd           10
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      4
+      app_limited    True
+      rtt            0.006/0.003
+      minrtt         0.003
+      send           436906666667bps
+      delivery_rate  87381333328bps
+      pacing_rate    791378113200bps
+      lastsnd        6672
+      lastrcv        6672
+      lastack        6672
+      skmem          r=0 rb=131072 t=0 tb=2626560 f=0 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  target     local port 49279   28 snapshots over 6.2 s: sent -390024 B, received -91222280 B, -65735 segs out, -87212 segs in
+      cwnd           10
+      rcv_space      65483
+      rcv_ssthresh   65483
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      5
+      app_limited    True
+      rtt            0.005/0.003
+      minrtt         0.003
+      send           524288000000bps
+      delivery_rate  87381333328bps
+      pacing_rate    911805217384bps
+      lastsnd        6676
+      lastrcv        6676
+      lastack        6676
+      skmem          r=0 rb=131072 t=0 tb=2626560 f=0 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  target     local port 60615    7 snapshots over 6.2 s: sent 0 B, received 0 B, 0 segs out, 0 segs in
+      cwnd           10
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            32768
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      delivered      3
+      app_limited    True
+      rtt            0.01/0.006
+      minrtt         0.003
+      send           262144000000bps
+      delivery_rate  87381333328bps
+      pacing_rate    482103908040bps
+      lastsnd        6672
+      lastrcv        6672
+      lastack        6672
+      skmem          r=0 rb=131072 t=0 tb=2626560 f=0 w=0 o=0 bl=0 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +1864978    segments sent
+  Tcp.InSegs         +1864978    segments received
+  Tcp.OutRsts        +5          resets sent
+  Tcp.EstabResets    +7          resets on established sockets
+  IpExt.InNoECTPkts                +1864978
+  IpExt.InOctets                   +1222643105
+  IpExt.OutOctets                  +1222643105
+  TcpExt.DelayedACKs               +2
+  TcpExt.TCPAbortOnClose           +3
+  TcpExt.TCPAbortOnData            +2
+  TcpExt.TCPBacklogCoalesce        +8
+  TcpExt.TCPDelivered              +1331252
+  TcpExt.TCPHPAcks                 +799945
+  TcpExt.TCPHPHits                 +1331191
+  TcpExt.TCPOrigDataSent           +1331248
+  TcpExt.TCPPureAcks               +56
+  TcpExt.TCPRcvCoalesce            +110
+  cgroup cpu.stat: nr_periods +82
+  interrupts on the benchmark CPUs 4-10: LOC 8780 (0.03/iter), RES 21 (0.00/iter), CAL 93 (0.00/iter), TLB 446 (0.00/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 1599376 (6.01/iter), NET_TX 0 (0.00/iter), TIMER 3702 (0.01/iter), SCHED 756 (0.00/iter)
+
+Per-iteration latency (post + post->completion), 262144 iterations: min 20 us, p1 22, p50 24, p90 25, p99 29, max 6859; mean 24 us, stdev 27 us
+  deciles (x p50): p10 0.96  p20 0.96  p30 0.96  p40 1.00  p50 1.00  p60 1.00  p70 1.00  p80 1.00  p90 1.04
+  worst iterations (index: us, x p50): #258049: 6859 (285.8x), #232488: 5146 (214.4x), #33297: 5017 (209.0x), #11978: 4977 (207.4x), #126977: 3399 (141.6x)
+  iterations above 1.5x p50: 78 of 262144, indices [1, 4097, 11978, 11979, 12289, 17566, 28673, 33297, 38323, 42709, 52064, 54769, 54937, 59831, 61441, 65989, 70704, 87211, 93325, 114896] ...
+  p50 / max per time-ordered bucket (us): 24/172 24/4977 24/37 24/655 24/5017 24/39 24/53 24/1764 24/3278 24/33 24/3313 24/148 24/35 24/31 24/158 24/3399 24/60 24/33 24/3331 24/40 24/160 24/33 24/209 24/37 24/34 24/3232 24/34 24/61 25/5146 25/56 25/40 25/6859

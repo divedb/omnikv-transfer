@@ -1,0 +1,86 @@
+omnikv-transfer (TCP), 1048576 B (1024 KiB) transfers, 32768 timed + 1024 warmup iterations
+B/W 3.536110 GB/s | Avg Lat 296.5 us | post 2.8 us | post->completion 293.7 us (p99 369.0 us)
+
+CPU accounting from 9.9 s of transfers (33.00 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+initiator    34773 yes      9940    9850      90     9931      0.2      58       37        21     679      0
+initiator    34805          9810      90    9720     9813      5.9   23684    23298       385    1335      0
+initiator    34774             0       0       0        0      0.0       5        5         0       6      0
+target       34804          6440      80    6360     6453     76.4  534898        0       124     779      0
+target       34785 yes       150      20     130      150     88.3   33302    33299         0      30      0
+target       34787             0       0       0        0      0.0       1        1         0       0      0
+initiator: 19.75 CPU-s (9.94 user + 9.81 sys), 0.598 CPU-s per GiB, 199% of one CPU over the run; 23340 voluntary + 406 involuntary context switches (0.7 per iteration)
+target: 6.59 CPU-s (0.10 user + 6.49 sys), 0.200 CPU-s per GiB, 66% of one CPU over the run; 33300 voluntary + 124 involuntary context switches (1.0 per iteration)
+
+Sockets between the two processes other than the control connection (port 12345); change from first to last snapshot, final values in brackets
+  initiator  local port 53332   11 snapshots over 9.3 s: sent 32765354224 B, received 0 B, 1030973 segs out, 528881 segs in
+      cwnd           120
+      ssthresh       40
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            65483
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      unacked        2
+      delivered      1049053
+      busy           9300ms
+      app_limited    True
+      rtt            0.026/0.001
+      minrtt         0.002
+      send           2417833846154bps
+      delivery_rate  209545600000bps
+      pacing_rate    3126898072536bps
+      lastrcv        9436
+      skmem          r=0 rb=131072 t=66763 tb=4194304 f=1311029 w=134859 o=0 bl=1280 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  target     local port 12346   11 snapshots over 9.3 s: sent 0 B, received 32765288688 B, 528880 segs out, 1030971 segs in
+      cwnd           10
+      ssthresh       66
+      rcv_space      6488213
+      rcv_ssthresh   3112347
+      mss            32768
+      rcvmss         65483
+      pmtu           65535
+      advmss         65483
+      delivered      3
+      app_limited    True
+      rtt            0.012/0.009
+      minrtt         0.007
+      rcv_rtt        0.87
+      send           218453333333bps
+      delivery_rate  37449142856bps
+      pacing_rate    427990204080bps
+      lastsnd        9436
+      lastack        964
+      skmem          r=66763 rb=6291456 t=0 tb=2626560 f=1149749 w=0 o=0 bl=1333 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +1687127    segments sent
+  Tcp.InSegs         +1687106    segments received
+  Tcp.OutRsts        +1          resets sent
+  Tcp.AttemptFails   +1          connect failures
+  IpExt.InNoECTPkts                +1687106
+  IpExt.InOctets                   +35521766009
+  IpExt.OutOctets                  +35521774821
+  TcpExt.DelayedACKs               +1
+  TcpExt.TCPBacklogCoalesce        +2607
+  TcpExt.TCPDelivered              +1115022
+  TcpExt.TCPHPAcks                 +563756
+  TcpExt.TCPHPHits                 +1114666
+  TcpExt.TCPHystartTrainCwnd       +40
+  TcpExt.TCPHystartTrainDetect     +1
+  TcpExt.TCPOrigDataSent           +1115020
+  TcpExt.TCPPureAcks               +5753
+  TcpExt.TCPRcvCoalesce            +2348
+  TcpExt.TW                        +2
+  cgroup cpu.stat: nr_periods +112
+  interrupts on the benchmark CPUs 4-10: LOC 15611 (0.46/iter), RES 9069 (0.27/iter), CAL 255 (0.01/iter), TLB 577 (0.02/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 1719055 (50.87/iter), NET_TX 1821 (0.05/iter), TIMER 7694 (0.23/iter), SCHED 7539 (0.22/iter), HRTIMER 2768 (0.08/iter)
+
+Per-iteration latency (post + post->completion), 32768 iterations: min 260 us, p1 275, p50 289, p90 297, p99 372, max 4460; mean 296 us, stdev 95 us
+  deciles (x p50): p10 0.97  p20 0.98  p30 0.99  p40 0.99  p50 1.00  p60 1.00  p70 1.01  p80 1.01  p90 1.03
+  worst iterations (index: us, x p50): #16358: 4460 (15.4x), #25301: 4432 (15.3x), #1905: 4308 (14.9x), #826: 4085 (14.1x), #29682: 3406 (11.8x)
+  iterations above 1.5x p50: 226 of 32768, indices [280, 281, 824, 825, 826, 827, 1355, 1356, 1357, 1905, 1906, 1915, 1916, 1917, 2691, 2692, 2693, 2695, 3294, 3295] ...
+  p50 / max per time-ordered bucket (us): 286/4085 288/4308 287/1789 286/3401 287/1841 288/2666 293/2873 292/1797 290/1358 290/1645 291/2866 290/1267 286/1560 290/2048 291/2300 291/4460 292/2233 293/2303 293/2584 291/2345 290/1506 291/2339 290/1612 298/927 288/4432 284/1361 286/2413 285/3087 288/3406 286/1664 286/1494 286/1920

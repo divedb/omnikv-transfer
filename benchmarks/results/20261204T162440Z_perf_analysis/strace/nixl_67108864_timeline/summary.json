@@ -1,0 +1,71 @@
+{
+ "run": "nixl_67108864_timeline",
+ "engine": "nixl",
+ "label": "NIXL (UCX/TCP)",
+ "block_size": 67108864,
+ "iterations": 4,
+ "warmup_iterations": 1,
+ "gib": 0.312,
+ "hooks": {
+  "initiator": {
+   "prefix": "",
+   "env": ""
+  },
+  "target": {
+   "prefix": "",
+   "env": ""
+  }
+ },
+ "bw_gbs": 3.66635,
+ "lat_us": 18304.0,
+ "post_us": 17840.2,
+ "tx_us": 451.2,
+ "tx_p99_us": 485.0,
+ "initiator_cpu_s_per_gib": 0.864,
+ "initiator_user_cpu_s_per_gib": 0.096,
+ "initiator_sys_cpu_s_per_gib": 0.768,
+ "initiator_cpu_share": 0.3187,
+ "initiator_ctxt_per_iter": 3684.2,
+ "initiator_runqueue_wait_ms": 0.3,
+ "target_cpu_s_per_gib": 1.696,
+ "target_user_cpu_s_per_gib": 0.16,
+ "target_sys_cpu_s_per_gib": 1.536,
+ "target_cpu_share": 0.6255,
+ "target_ctxt_per_iter": 14051.2,
+ "target_runqueue_wait_ms": 0.6,
+ "netstat_delta": {
+  "TcpExt.TCPHPHits": 5148,
+  "TcpExt.TCPPureAcks": 210,
+  "TcpExt.TCPHPAcks": 174,
+  "TcpExt.TCPBacklogCoalesce": 38,
+  "TcpExt.TCPAbortOnData": 2,
+  "TcpExt.TCPAbortOnClose": 3,
+  "TcpExt.TCPRcvCoalesce": 13,
+  "TcpExt.TCPWantZeroWindowAdv": 1,
+  "TcpExt.TCPOrigDataSent": 5207,
+  "TcpExt.TCPHystartTrainDetect": 1,
+  "TcpExt.TCPHystartTrainCwnd": 83,
+  "TcpExt.TCPDelivered": 5211,
+  "IpExt.InOctets": 335839826,
+  "IpExt.OutOctets": 335839826,
+  "IpExt.InNoECTPkts": 5642
+ },
+ "cgroup_throttled": 0,
+ "interrupts": {
+  "LOC": 1677,
+  "RES": 1290,
+  "CAL": 117,
+  "TLB": 231
+ },
+ "softirqs": {
+  "NET_RX": 5567,
+  "NET_TX": 0,
+  "TIMER": 1344,
+  "SCHED": 996
+ },
+ "tx_p50_us": 463.5,
+ "tx_p90_us": 481.1,
+ "tx_max_us": 485.0,
+ "tx_over_1.5x_p50": 0,
+ "tx_samples": 4
+}

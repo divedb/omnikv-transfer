@@ -1,0 +1,44 @@
+# 2026-12-04T17:07:37Z on autodl-container-08b111a452-18d0d0ae: what this container allows an observer to do
+## versions
+strace   strace -- version 5.16
+ss       ss utility, iproute2-5.15.0
+tcpdump  tcpdump version 4.99.1
+ethtool  ethtool version 5.16
+vmstat   vmstat from procps-ng 3.3.17
+pidstat  Usage: pidstat [ options ] [ <interval> [ <count> ] ] [ -e <program> <args> ]
+## perf
+/usr/lib/linux-tools-5.15.0-204/perf: perf version 5.15.224
+   Error:
+   No permission to enable task-clock:u event.
+perf_event_paranoid=3 kptr_restrict=1
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+Cpus_allowed_list:	0-95
+ptrace_scope=1
+## socket buffer limits (SO_SNDBUF/SO_RCVBUF are clamped to net.core.wmem_max/rmem_max)
+SO_SNDBUF request 1 GiB -> 425984 bytes
+SO_RCVBUF request 1 GiB -> 425984 bytes
+## tcp sysctls
+tcp_wmem=4096	16384	4194304
+tcp_rmem=4096	131072	6291456
+tcp_congestion_control=cubic
+tcp_autocorking=1
+tcp_limit_output_bytes=1048576
+tcp_timestamps=1
+tcp_sack=1
+tcp_window_scaling=1
+tcp_slow_start_after_idle=1
+tcp_mtu_probing=0
+## loopback device
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00 promiscuity 0 minmtu 0 maxmtu 0 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 
+    RX:     bytes   packets errors dropped  missed   mcast           
+    2770483618441 100054424      0       0       0       0 
+    TX:     bytes   packets errors dropped carrier collsns           
+    2770483618441 100054424      0       0       0       0 
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: on
+## cgroup CPU quota
+1200000 100000 
+## system_info.sh

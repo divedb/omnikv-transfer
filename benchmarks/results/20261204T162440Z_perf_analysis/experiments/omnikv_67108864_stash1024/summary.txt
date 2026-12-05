@@ -1,0 +1,98 @@
+omnikv-transfer (TCP), 67108864 B (65536 KiB) transfers, 1024 timed + 16 warmup iterations
+B/W 3.676930 GB/s | Avg Lat 18251.3 us | post 2.9 us | post->completion 18248.4 us (p99 27191.0 us)
+hooks[initiator]: LD_PRELOAD=/home/gc/scratch/perf-analysis-20261205/bin/gather_send.so MAX_STASH=1024 GATHER_LOG=/home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_stash1024/gather.log
+
+CPU accounting from 17.9 s of transfers (65.00 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+initiator    38728 yes     17940   17940       0    17940      0.1      30       22         8     113      0
+initiator    38761         17870      80   17790    17873      3.4     840      296       544  114828      0
+initiator    38729             0       0       0        0      0.0       0        0         0       0      0
+target       38760         15550      90   15460    15551     28.0  739600   739465       114   81941      0
+target       38734 yes        10       0      10        9     29.7    1001     1001         0      26      0
+target       38744             0       0       0        0      0.0       0        0         0       0      0
+initiator: 35.81 CPU-s (18.02 user + 17.79 sys), 0.551 CPU-s per GiB, 200% of one CPU over the run; 318 voluntary + 552 involuntary context switches (0.8 per iteration)
+target: 15.56 CPU-s (0.09 user + 15.47 sys), 0.239 CPU-s per GiB, 87% of one CPU over the run; 740466 voluntary + 114 involuntary context switches (712.1 per iteration)
+
+Sockets between the two processes other than the control connection (port 12345); change from first to last snapshot, final values in brackets
+  initiator  local port 38036   19 snapshots over 17.9 s: sent 65901028720 B, received 0 B, 1007527 segs out, 501950 segs in
+      cwnd           70
+      ssthresh       70
+      rcv_space      65495
+      rcv_ssthresh   65495
+      mss            65483
+      rcvmss         536
+      pmtu           65535
+      advmss         65483
+      unacked        1
+      retrans        0/2
+      delivered      1061915
+      dsack_dups     2
+      busy           18836ms
+      rwnd_limited   188ms(1.0%)
+      rtt            0.234/0.034
+      minrtt         0.002
+      send           156711452991bps
+      delivery_rate  31991694656bps
+      pacing_rate    190909223424bps
+      bytes_retrans  108560
+      lastrcv        18912
+      skmem          r=0 rb=131072 t=0 tb=4194304 f=696285 w=602147 o=0 bl=1280 d=0
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+  target     local port 12346   19 snapshots over 17.9 s: sent 0 B, received 65910153263 B, 502021 segs out, 1007668 segs in
+      cwnd           10
+      ssthresh       70
+      rcv_space      4187785
+      rcv_ssthresh   3129147
+      mss            32768
+      rcvmss         65483
+      pmtu           65535
+      advmss         65483
+      delivered      3
+      app_limited    True
+      rtt            0.012/0.006
+      minrtt         0.004
+      rcv_rtt        0.852
+      send           218453333333bps
+      delivery_rate  65536000000bps
+      pacing_rate    436906666664bps
+      lastsnd        18900
+      lastack        152
+      skmem          r=66763 rb=6291456 t=0 tb=2626560 f=1035061 w=0 o=0 bl=0 d=2
+      (r: receive queue bytes, rb: receive buffer size, t: write queue bytes, tb: send buffer size, w: bytes queued to the device and not yet freed, bl: backlog, d: drops)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.RetransSegs    +2          segments retransmitted
+  Tcp.OutSegs        +1598849    segments sent
+  Tcp.InSegs         +1598850    segments received
+  IpExt.InNoECTPkts                +1598850
+  IpExt.InOctets                   +69876484284
+  IpExt.OutOctets                  +69876484336
+  TcpExt.DelayedACKLost            +2
+  TcpExt.TCPBacklogCoalesce        +432525
+  TcpExt.TCPDSACKOldSent           +2
+  TcpExt.TCPDSACKRecv              +2
+  TcpExt.TCPDSACKUndo              +1
+  TcpExt.TCPDelivered              +1067067
+  TcpExt.TCPFastRetrans            +2
+  TcpExt.TCPHPAcks                 +81689
+  TcpExt.TCPHPHits                 +1066545
+  TcpExt.TCPKeepAlive              +1
+  TcpExt.TCPOFOQueue               +1
+  TcpExt.TCPOrigDataSent           +1067063
+  TcpExt.TCPPureAcks               +17566
+  TcpExt.TCPRcvCoalesce            +3969
+  TcpExt.TCPSackRecovery           +1
+  TcpExt.TCPSackShiftFallback      +1
+  TcpExt.TCPWantZeroWindowAdv      +518
+  TcpExt.TW                        +2
+  cgroup cpu.stat: nr_periods +201
+  interrupts on the benchmark CPUs 4-10: LOC 26267 (25.26/iter), RES 4763 (4.58/iter), CAL 497 (0.48/iter), TLB 1843 (1.77/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 1355282 (1303.16/iter), NET_TX 816 (0.78/iter), TIMER 18545 (17.83/iter), SCHED 8778 (8.44/iter), HRTIMER 5499 (5.29/iter)
+
+Per-iteration latency (post + post->completion), 1024 iterations: min 45 us, p1 17502, p50 18006, p90 18316, p99 27036, max 33528; mean 18251 us, stdev 1569 us
+  deciles (x p50): p10 0.99  p20 0.99  p30 0.99  p40 1.00  p50 1.00  p60 1.00  p70 1.01  p80 1.01  p90 1.02
+  worst iterations (index: us, x p50): #368: 33528 (1.9x), #169: 33309 (1.8x), #653: 30517 (1.7x), #32: 30409 (1.7x), #498: 29952 (1.7x)
+  iterations above 1.5x p50: 11 of 1024, indices [32, 49, 93, 169, 194, 260, 368, 382, 498, 653, 841]
+  p50 / max per time-ordered bucket (us): 18125/21427 18227/30409 18321/27201 17996/19678 18032/18429 17971/33309 18038/27864 17954/18744 18038/29820 18029/19213 18122/18508 18076/33528 17985/18254 18014/19280 17912/18230 17995/29952 18051/18775 18010/18417 17931/18180 17949/24968 18003/30517 17982/18281 18026/18293 18025/18461 17904/19247 17708/18335 17857/29040 17928/18958 17877/18560 18137/26483 18037/23685 17874/20870
+
+vmstat over the run (6 s): user 6% sys 2% idle 91% wait 0% steal 0%

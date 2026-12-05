@@ -1,0 +1,34 @@
+NIXL (UCX/TCP), 4096 B (4 KiB) transfers, 4096 timed + 1024 warmup iterations
+B/W 0.151994 GB/s | Avg Lat 26.9 us | post 9.8 us | post->completion 17.1 us (p99 21.0 us)
+
+CPU accounting from 0.0 s of transfers (0.02 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+
+no socket snapshots (observers disabled, or the run was too short)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +36688      segments sent
+  Tcp.InSegs         +36688      segments received
+  Tcp.OutRsts        +5          resets sent
+  Tcp.EstabResets    +7          resets on established sockets
+  IpExt.InNoECTPkts                +36688
+  IpExt.InOctets                   +23556598
+  IpExt.OutOctets                  +23556598
+  TcpExt.TCPAbortOnClose           +3
+  TcpExt.TCPAbortOnData            +2
+  TcpExt.TCPBacklogCoalesce        +24
+  TcpExt.TCPDelivered              +25650
+  TcpExt.TCPHPAcks                 +16050
+  TcpExt.TCPHPHits                 +25624
+  TcpExt.TCPOrigDataSent           +25646
+  TcpExt.TCPPureAcks               +45
+  TcpExt.TCPRcvCoalesce            +6
+  cgroup cpu.stat: nr_periods +18
+  interrupts on the benchmark CPUs 4-10: LOC 949 (0.19/iter), RES 10 (0.00/iter), CAL 77 (0.02/iter), TLB 160 (0.03/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 32009 (6.25/iter), TIMER 672 (0.13/iter), SCHED 198 (0.04/iter)
+
+Per-iteration latency (post + post->completion), 4096 iterations: min 25 us, p1 25, p50 27, p90 28, p99 30, max 120; mean 27 us, stdev 2 us
+  deciles (x p50): p10 0.96  p20 0.96  p30 0.96  p40 1.00  p50 1.00  p60 1.00  p70 1.00  p80 1.00  p90 1.04
+  worst iterations (index: us, x p50): #356: 120 (4.4x), #3073: 103 (3.8x), #2588: 38 (1.4x), #3769: 38 (1.4x), #1845: 37 (1.4x)
+  iterations above 1.5x p50: 2 of 4096, indices [356, 3073]
+  p50 / max per time-ordered bucket (us): 26/32 26/31 27/120 27/32 27/33 27/34 27/30 27/31 27/32 27/31 27/30 27/30 27/30 27/31 27/37 27/31 27/32 27/31 27/29 27/31 27/38 27/34 27/31 27/32 27/103 27/31 27/28 27/30 27/32 27/38 27/35 27/34

@@ -1,0 +1,7 @@
+Using address 127.0.0.1 port 12345 for ASIO runtime
+ASIO runtime bind/listen error -- using connect() instead
+Init nixl worker, dev all rank 1, type target, hostname autodl-container-08b111a452-18d0d0ae
+W1205 00:27:45.983004   31106 ucx_utils.cpp:897] nixlUcxContext target: 8 NVIDIA GPU(s) were detected, but UCX CUDA support was not found! GPU memory is not supported.
+[1796401665.981259] [autodl-container-08b111a452-18d0d0ae:31106:0]     ucp_context.c:1545 UCX  WARN  transport 'cuda_copy' is not available, please use one or more of: cma, mm, posix, self, shm, sm, sysv, tcp
+Waiting for all processes to start... (expecting 2 total: 1 initiators and 1 targets)
+All processes are ready to proceed

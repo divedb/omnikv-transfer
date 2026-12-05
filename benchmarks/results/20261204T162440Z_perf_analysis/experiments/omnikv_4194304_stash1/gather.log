@@ -1,0 +1,2 @@
+exit: buffered_calls 266240 (17448304640 bytes) in 266240 sendmsg syscalls, 266240 batches; chunk 65536, max_stash 1
+exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1

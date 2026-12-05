@@ -1,0 +1,50 @@
+capture: 36628 TCP packets on lo, 20.5 MiB of data from 172.17.0.4:35501 to 172.17.0.4:47169
+data packets 15349, mean 1403 B, min 9, max 4121 B; most common lengths: 4121 B x5116, 25 B x5115, 64 B x5115, 42 B x1, 66 B x1, 9 B x1
+reverse direction: 5640 pure ACKs (0.367 per data packet), 10234 data packets; 5405 other packets (SYN, FIN, RST, other connections)
+span of the data packets 0.148 s -> 0.146 GB/s over the span (103742 data packets per second)
+gaps between consecutive data packets (us): median 6.0, p90 16.0, p99 19.1, max 7319
+gaps over 100 us: 7 (0.05% of gaps), 9.5 ms in total = 6.4% of the span; largest 8 (ms): 7.32 0.96 0.50 0.25 0.18 0.16 0.11
+ACK covering a data packet (us): median 6.9, p90 23.1, p99 24.1, max 332
+receive window advertised by the receiver (scaled bytes): min 491, max 24555; 0 zero-window probes
+first packets of the bulk flow (us since capture start, direction, length or ACK):
+        0.0  > S   S
+        3.8  < S.  ACK 580415861
+        7.9  > .   ACK 541781272
+       19.8  > P.  data 42 B seq 580415861:580415903
+       21.9  < .   ACK 580415903
+     7064.8  < P.  data 9 B seq 541781272:541781281
+     7067.0  > .   ACK 541781281
+     7339.0  > P.  data 66 B seq 580415903:580415969
+     7343.8  < .   ACK 580415969
+     7826.8  < P.  data 34 B seq 541781281:541781315
+     7829.9  > .   ACK 541781315
+     7834.9  > P.  data 9 B seq 580415969:580415978
+     7836.8  < .   ACK 580415978
+     7857.8  < P.  data 35 B seq 541781315:541781350
+     7859.9  > .   ACK 541781350
+     7871.9  > P.  data 4121 B seq 580415978:580420099
+     7875.0  < .   ACK 580420099
+     7880.9  > P.  data 25 B seq 580420099:580420124
+     7882.8  < P.  data 9 B seq 541781350:541781359
+     7885.0  > .   ACK 541781359
+     7887.8  < .   ACK 580420124
+     7893.8  < P.  data 9 B seq 541781359:541781368
+     7895.0  > .   ACK 541781368
+     7926.0  < P.  data 66 B seq 541781368:541781434
+     7926.9  > .   ACK 541781434
+     8837.9  > P.  data 64 B seq 580420124:580420188
+     8842.0  < .   ACK 580420188
+     8858.9  > P.  data 4121 B seq 580420188:580424309
+     8860.8  < .   ACK 580424309
+     8865.8  > P.  data 25 B seq 580424309:580424334
+     8866.8  < P.  data 9 B seq 541781434:541781443
+     8868.9  > .   ACK 541781443
+     8870.8  < .   ACK 580424334
+     8876.8  < P.  data 9 B seq 541781443:541781452
+     8878.0  > .   ACK 541781452
+     8884.0  > P.  data 64 B seq 580424334:580424398
+     8889.0  < .   ACK 580424398
+     8890.9  > P.  data 4121 B seq 580424398:580428519
+     8896.8  < P.  data 9 B seq 541781452:541781461
+     8896.8  > P.  data 25 B seq 580428519:580428544
+transfers start with a 25 B packet (5116 of them); gap to the payload packet that follows (us): median 16.0, p90 17.2, max 957

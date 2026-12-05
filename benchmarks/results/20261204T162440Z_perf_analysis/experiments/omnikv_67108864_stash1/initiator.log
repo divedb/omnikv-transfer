@@ -1,0 +1,36 @@
+Using address 127.0.0.1 port 12345 for ASIO runtime
+Waiting for all processes to start... (expecting 2 total: 1 initiators and 1 targets)
+All processes are ready to proceed
+omnikv worker initiator: 1 DRAM buffer(s) of 268435456 bytes at 0x7fadbffff000
+omnikv worker initiator: data plane up, peer 'target'
+****************************************************************************************************************************************************************
+NIXLBench Configuration
+****************************************************************************************************************************************************************
+Runtime (--runtime_type=[ETCD,ASIO])                        : ASIO
+ASIO Address (--asio_address)                               : 127.0.0.1
+ASIO Port (--asio_port)                                     : 12345
+Worker type (--worker_type=[nixl,nvshmem,omnikv])           : omnikv
+Initiator seg type (--initiator_seg_type=[DRAM,VRAM])       : DRAM
+Target seg type (--target_seg_type=[DRAM,VRAM])             : DRAM
+Scheme (--scheme=[pairwise,manytoone,onetomany,tp])         : pairwise
+Mode (--mode=[SG,MG])                                       : SG
+Op type (--op_type=[READ,WRITE,QUERY])                      : WRITE
+Check consistency (--check_consistency=[0,1])               : 0
+Total buffer size (--total_buffer_size=N)                   : 268435456
+Num initiator dev (--num_initiator_dev=N)                   : 1
+Num target dev (--num_target_dev=N)                         : 1
+Start block size (--start_block_size=N)                     : 67108864
+Max block size (--max_block_size=N)                         : 67108864
+Start batch size (--start_batch_size=N)                     : 1
+Max batch size (--max_batch_size=N)                         : 1
+Batch repeat (--batch_repeat=N)                             : 1
+Num iter (--num_iter=N)                                     : 16384
+Warmup iter (--warmup_iter=N)                               : 256
+Large block iter factor (--large_blk_iter_ftr=N)            : 16
+Num threads (--num_threads=N)                               : 1
+Use Device API (--use_device_api=[0,1])                     : 0
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Block Size (B)      Batch Size     B/W (GB/Sec)   Avg Lat. (us)  Avg Prep (us)  P99 Prep (us)  Avg Post (us)  P99 Post (us)  Avg Tx (us)    P99 Tx (us)    
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+67108864            1              3.050402       22000.0        1.0            1.0            3.2            14.0           21996.7        28735.0        

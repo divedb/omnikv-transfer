@@ -1,0 +1,39 @@
+==================== initiator: omnikv_4096_timeline  (28373 traced calls)
+thread  calls  wall(s)  top calls
+28901   20296    0.303  futex x10056 (0.189s), sendto x10240 (0.114s)
+28858    8015    1.102  futex x7917 (1.087s), clock_nanosleep x2 (0.013s), writev x30 (0.000s), write x39 (0.000s), read x15 (0.000s), socket x3 (0.000s)
+28859      50    1.942  epoll_wait x23 (1.941s), recvfrom x14 (0.000s), sendto x5 (0.000s), futex x7 (0.000s), accept x1 (0.000s)
+I/O calls (asked = requested bytes, got = bytes returned; strace inflates the times):
+  fd 1 write     asked          ?  x23      got   1,965 B  avg     11.0 us  max      26.0 us  total 0.000 s
+  fd 3 read      asked          ?  x24      got  22,375 B  avg      8.3 us  max      12.0 us  total 0.000 s
+  fd 11 sendto    asked       16 B  x5120    got    80 KiB  avg     11.6 us  max      39.0 us  total 0.059 s
+  fd 11 sendto    asked      4 KiB  x5120    got    20 MiB  avg     10.8 us  max      27.0 us  total 0.055 s
+  fd 12 writev    asked    8,191 B  x14      got 114,674 B  avg     12.9 us  max      14.0 us  total 0.000 s
+  fd 12 writev    asked    8,193 B  x5       got  40,965 B  avg     13.0 us  max      14.0 us  total 0.000 s
+  fd 12 writev    asked    8,194 B  x2       got  16,388 B  avg     13.0 us  max      13.0 us  total 0.000 s
+  fd 12 writev    asked    8,197 B  x2       got  16,394 B  avg     14.0 us  max      16.0 us  total 0.000 s
+  fd 12 writev    asked    8,202 B  x1       got   8,202 B  avg     23.0 us  max      23.0 us  total 0.000 s
+  fd 12 writev    asked    8,196 B  x1       got   8,196 B  avg     14.0 us  max      14.0 us  total 0.000 s
+  fd 12 writev    asked      8 KiB  x1       got     8 KiB  avg     15.0 us  max      15.0 us  total 0.000 s
+  fd 12 writev    asked    8,195 B  x1       got   8,195 B  avg     13.0 us  max      13.0 us  total 0.000 s
+  fd 12 writev    asked    8,198 B  x1       got   8,198 B  avg     13.0 us  max      13.0 us  total 0.000 s
+  fd 12 writev    asked    8,205 B  x1       got   8,205 B  avg     14.0 us  max      14.0 us  total 0.000 s
+  fd 12 writev    asked    8,201 B  x1       got   8,201 B  avg     14.0 us  max      14.0 us  total 0.000 s
+data thread 28901: 0.711 s from its first to its last I/O call: 16.1% in I/O calls, 22.2% in waits (epoll, futex, sleep, yield), 61.7% between calls (user space, or runnable and not running)
+transfers on fd 11 split at a <= 64 B header: 5120
+     4,112 B in     2 I/O calls (16 B x1, 4 KiB x1); EAGAIN x0, waits x0;    0.065 ms,   0.039 ms of it in the I/O calls
+     4,112 B in     2 I/O calls (16 B x1, 4 KiB x1); EAGAIN x0, waits x3;    0.202 ms,   0.027 ms of it in the I/O calls
+     4,112 B in     2 I/O calls (16 B x1, 4 KiB x1); EAGAIN x0, waits x2;    0.133 ms,   0.025 ms of it in the I/O calls
+     4,112 B in     2 I/O calls (16 B x1, 4 KiB x1); EAGAIN x0, waits x1;    0.109 ms,   0.025 ms of it in the I/O calls
+     4,112 B in     2 I/O calls (16 B x1, 4 KiB x1); EAGAIN x0, waits x1;    0.100 ms,   0.025 ms of it in the I/O calls
+     4,112 B in     2 I/O calls (16 B x1, 4 KiB x1); EAGAIN x0, waits x1;    0.101 ms,   0.026 ms of it in the I/O calls
+  median of the middle 5118: 0.123 ms per transfer, 2 I/O calls
+==================== target: omnikv_4096_timeline  (25708 traced calls)
+thread  calls  wall(s)  top calls
+28900   15361    0.420  recvfrom x10241 (0.372s), futex x5120 (0.048s)
+28876   10290    0.557  futex x10253 (0.543s), accept x1 (0.010s), clock_nanosleep x1 (0.003s), read x15 (0.000s), write x9 (0.000s), sendto x2 (0.000s)
+28893      45    0.915  epoll_wait x20 (0.915s), sendto x7 (0.000s), recvfrom x10 (0.000s), futex x6 (0.000s), socket x1 (0.000s), poll x1 (0.000s)
+I/O calls (asked = requested bytes, got = bytes returned; strace inflates the times):
+  fd 3 read      asked          ?  x24      got  22,375 B  avg      8.3 us  max      11.0 us  total 0.000 s
+  fd 11 recvfrom  asked      4 KiB  x4877    got 19508 KiB  avg      8.7 us  max      25.0 us  total 0.042 s
+data thread 28900: 0.711 s from its first to its last I/O call: 51.3% in I/O calls, 6.8% in waits (epoll, futex, sleep, yield), 42.0% between calls (user space, or runnable and not running)

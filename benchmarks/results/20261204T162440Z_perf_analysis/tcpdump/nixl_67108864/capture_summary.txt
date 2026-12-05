@@ -1,0 +1,8 @@
+capture: 50496 TCP packets on lo, 2092.4 MiB of data from 172.17.0.4:42561 to 172.17.0.4:42275
+data packets 33586, mean 65326 B, min 9, max 65483 B; most common lengths: 65483 B x33472, 25 B x32, 64 B x32, 54297 B x31, 32768 B x15, 42 B x1
+reverse direction: 16707 pure ACKs (0.497 per data packet), 68 data packets; 135 other packets (SYN, FIN, RST, other connections)
+span of the data packets 0.591 s -> 3.711 GB/s over the span (56802 data packets per second)
+gaps between consecutive data packets (us): median 16.0, p90 20.0, p99 31.9, max 7308
+gaps over 100 us: 9 (0.03% of gaps), 14.2 ms in total = 2.4% of the span; largest 8 (ms): 7.31 4.03 1.11 0.48 0.36 0.31 0.25 0.24
+ACK covering a data packet (us): median 16.2, p90 31.9, p99 59.1, max 4131
+receive window advertised by the receiver (scaled bytes): min 123, max 24401; 0 zero-window probes

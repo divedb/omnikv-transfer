@@ -25,6 +25,9 @@ ucx_proto_trace.sh        proves which UCX transport carries the NIXL transfers
 system_info.sh            hardware / kernel / version record
 collect_results.py        NIXLBench logs + raw samples -> CSVs and a table
 plot_nixlbench.py         the Matplotlib figures
+analysis/                 Linux-tool analysis of the gap: run_focused.sh, battery.sh,
+                          analyzers, the LD_PRELOAD experiment and the plain-socket
+                          microbenchmark (docs/PERF_ANALYSIS.md)
 ../results/<run>/         everything a campaign produced (see below)
 ```
 
@@ -171,8 +174,11 @@ uncommitted TCP backend. Details in `environment.txt`.
 
 ## Where the time goes
 
-Observations from the recorded data, meant as starting points rather than
-conclusions:
+Observations from the recorded data. The large-transfer gap and the tails
+were followed up with Linux tooling on the benchmark host; the cause, the
+experiments and the evidence are in
+[docs/PERF_ANALYSIS.md](../../docs/PERF_ANALYSIS.md) and
+[results/20261204T162440Z_perf_analysis](../results/20261204T162440Z_perf_analysis).
 
 - **Small transfers.** At 4 KiB omnikv-transfer spends about 2.4 us in
   `Submit()` and 12.7 us until completion; NIXL spends 8.3 us in the post call
@@ -182,11 +188,16 @@ conclusions:
   (`plots/latency_breakdown.png`).
 - **Large transfers.** omnikv-transfer's time is almost entirely the worker
   thread's blocking send. Its plateau of 3.1 to 3.6 GB/s is 12 to 23% under
-  UCX's. Differences worth measuring next: socket buffer sizes (UCX sets its
-  own, this backend relies on kernel autotuning capped at `tcp_wmem`/`tcp_rmem`,
-  4 and 6 MiB on this host), the single unchunked `asio::write` per segment,
-  the single receiving thread, and the thread handoff per transfer.
+  UCX's. The cause, measured in `analysis/`: `asio::write(...,
+  transfer_exactly(n))` hands the socket 64 KiB per call, so a frame costs
+  one blocking `send()` per 64 KiB, and each 65,536-byte call leaves a
+  53-byte remainder segment on loopback. Handing the kernel the same buffers
+  in one `sendmsg` per frame gives +14 to 19% on the unmodified binary.
+  Socket buffer sizes are not the difference: both engines autotune to the
+  same limits.
 - **Tails.** omnikv-transfer's p99 at 4 MiB is 4.3 ms against a median of
   1.17 ms. NIXL's p99 spikes at 8 MiB and above 32 MiB because some posts
   return before the transfer is finished (`samples_summary.csv`,
-  `plots/iteration_latency_percentiles.png`).
+  `plots/iteration_latency_percentiles.png`). With 4,096 iterations per
+  engine instead of 63, omnikv-transfer's p99 is 1.52 ms and both engines
+  show rare outliers of the same size.

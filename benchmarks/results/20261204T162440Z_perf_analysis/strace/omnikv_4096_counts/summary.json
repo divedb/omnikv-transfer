@@ -1,0 +1,65 @@
+{
+ "run": "omnikv_4096_counts",
+ "engine": "omnikv",
+ "label": "omnikv-transfer (TCP)",
+ "block_size": 4096,
+ "iterations": 16384,
+ "warmup_iterations": 1008,
+ "gib": 0.066,
+ "hooks": {
+  "initiator": {
+   "prefix": "",
+   "env": ""
+  },
+  "target": {
+   "prefix": "",
+   "env": ""
+  }
+ },
+ "bw_gbs": 0.044287,
+ "lat_us": 92.5,
+ "post_us": 12.8,
+ "tx_us": 79.6,
+ "tx_p99_us": 101.0,
+ "initiator_cpu_s_per_gib": 48.8355,
+ "initiator_user_cpu_s_per_gib": 16.4292,
+ "initiator_sys_cpu_s_per_gib": 15.977,
+ "initiator_cpu_share": 1.9238,
+ "initiator_ctxt_per_iter": -0.41,
+ "initiator_runqueue_wait_ms": 15.1,
+ "target_cpu_s_per_gib": 17.0321,
+ "target_user_cpu_s_per_gib": 0.9044,
+ "target_sys_cpu_s_per_gib": 15.2234,
+ "target_cpu_share": 0.671,
+ "target_ctxt_per_iter": 6.35,
+ "target_runqueue_wait_ms": 0.6,
+ "netstat_delta": {
+  "TcpExt.TCPHPHits": 34793,
+  "TcpExt.TCPPureAcks": 63,
+  "TcpExt.TCPHPAcks": 17354,
+  "TcpExt.TCPRcvCoalesce": 90,
+  "TcpExt.TCPOrigDataSent": 34804,
+  "TcpExt.TCPDelivered": 34806,
+  "IpExt.InOctets": 74231861,
+  "IpExt.OutOctets": 74231861,
+  "IpExt.InNoECTPkts": 52226
+ },
+ "cgroup_throttled": 0,
+ "interrupts": {
+  "LOC": 3285,
+  "RES": 3136,
+  "CAL": 26,
+  "TLB": 3898
+ },
+ "softirqs": {
+  "NET_RX": 51275,
+  "NET_TX": 0,
+  "TIMER": 2055,
+  "SCHED": 1656
+ },
+ "tx_p50_us": 78.0,
+ "tx_p90_us": 94.0,
+ "tx_max_us": 10860.0,
+ "tx_over_1.5x_p50": 8,
+ "tx_samples": 16384
+}

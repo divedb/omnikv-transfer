@@ -1,0 +1,32 @@
+omnikv-transfer (TCP), 4096 B (4 KiB) transfers, 4096 timed + 1024 warmup iterations
+B/W 0.248000 GB/s | Avg Lat 16.5 us | post 2.3 us | post->completion 14.1 us (p99 18.0 us)
+
+CPU accounting from 0.0 s of transfers (0.02 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+
+no socket snapshots (observers disabled, or the run was too short)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +15429      segments sent
+  Tcp.InSegs         +15429      segments received
+  Tcp.OutRsts        +1          resets sent
+  Tcp.AttemptFails   +1          connect failures
+  IpExt.InNoECTPkts                +15429
+  IpExt.InOctets                   +21855953
+  IpExt.OutOctets                  +21855953
+  TcpExt.TCPBacklogCoalesce        +4
+  TcpExt.TCPDelivered              +10262
+  TcpExt.TCPHPAcks                 +5124
+  TcpExt.TCPHPHits                 +10253
+  TcpExt.TCPOrigDataSent           +10260
+  TcpExt.TCPPureAcks               +36
+  TcpExt.TCPRcvCoalesce            +8
+  cgroup cpu.stat: nr_periods +11
+  interrupts on the benchmark CPUs 4-10: LOC 525 (0.10/iter), RES 37 (0.01/iter), CAL 4 (0.00/iter), TLB 16 (0.00/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 10367 (2.02/iter), NET_TX 0 (0.00/iter), TIMER 187 (0.04/iter), SCHED 164 (0.03/iter)
+
+Per-iteration latency (post + post->completion), 4096 iterations: min 8 us, p1 11, p50 17, p90 18, p99 20, max 29; mean 16 us, stdev 2 us
+  deciles (x p50): p10 0.76  p20 0.88  p30 0.94  p40 1.00  p50 1.00  p60 1.00  p70 1.06  p80 1.06  p90 1.06
+  worst iterations (index: us, x p50): #450: 29 (1.7x), #3106: 26 (1.5x), #2387: 26 (1.5x), #1905: 25 (1.5x), #1664: 24 (1.4x)
+  iterations above 1.5x p50: 3 of 4096, indices [450, 2387, 3106]
+  p50 / max per time-ordered bucket (us): 17/20 17/24 17/20 17/29 17/19 17/22 17/20 17/21 17/20 17/23 17/20 17/24 17/21 17/24 17/25 17/21 17/22 17/20 17/26 17/20 17/22 17/21 17/20 17/19 17/26 17/19 17/23 17/20 17/23 17/21 17/22 17/23

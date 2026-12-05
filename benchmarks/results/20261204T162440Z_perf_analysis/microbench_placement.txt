@@ -1,0 +1,14 @@
+# tcp_stream_bench: how much the placement of the two threads moves the result
+# (same binary, 4 MiB messages, 6144 timed messages, copied from the battery log)
+# pattern: 64 KiB send()s and 64 KiB recv() requests, i.e. the library's data path
+cpus 8,4: 2.810 GB/s, sender 0.367 CPU-s/GiB, receiver 0.318 CPU-s/GiB
+cpus 9,5: 3.043 GB/s, sender 0.347 CPU-s/GiB, receiver 0.298 CPU-s/GiB
+cpus 10,6: 2.946 GB/s, sender 0.355 CPU-s/GiB, receiver 0.307 CPU-s/GiB
+cpus 9,4: 3.094 GB/s, sender 0.341 CPU-s/GiB, receiver 0.294 CPU-s/GiB
+cpus 8,5: 2.945 GB/s, sender 0.356 CPU-s/GiB, receiver 0.304 CPU-s/GiB
+cpus 10,4: 3.074 GB/s, sender 0.342 CPU-s/GiB, receiver 0.296 CPU-s/GiB
+cpus 9,6: 3.064 GB/s, sender 0.343 CPU-s/GiB, receiver 0.304 CPU-s/GiB
+# pattern: one send() per message, 64 KiB recv() requests
+cpus 8,4: 3.570 GB/s, sender 0.297 CPU-s/GiB, receiver 0.257 CPU-s/GiB
+cpus 9,5: 3.352 GB/s, sender 0.299 CPU-s/GiB, receiver 0.279 CPU-s/GiB
+cpus 10,6: 3.508 GB/s, sender 0.298 CPU-s/GiB, receiver 0.264 CPU-s/GiB

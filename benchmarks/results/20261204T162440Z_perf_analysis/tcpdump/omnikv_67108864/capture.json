@@ -1,0 +1,50 @@
+{
+ "packets": 101006,
+ "data_packets": 67313,
+ "bytes": 2204566045,
+ "mean_data_packet_bytes": 32750.970020649802,
+ "max_data_packet_bytes": 65483,
+ "min_data_packet_bytes": 4,
+ "pure_acks": 33665,
+ "reverse_data_packets": 2,
+ "span_s": 0.7381241321563721,
+ "gbs_over_span": 2.986714495513827,
+ "common_lengths": [
+  [
+   65483,
+   33637
+  ],
+  [
+   53,
+   33637
+  ],
+  [
+   16,
+   33
+  ],
+  [
+   32768,
+   4
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   9,
+   1
+  ]
+ ],
+ "gap_us_median": 12.874603271484375,
+ "gap_us_p99": 20.02716064453125,
+ "gap_us_max": 315.9046173095703,
+ "gaps_over_100us": 30,
+ "gap_share_pct": 0.6699146004237193,
+ "ack_delay_us_median": 15.974044799804688,
+ "ack_delay_us_p99": 22.88818359375,
+ "ack_delay_us_max": 972.9862213134766,
+ "rcv_win_min": 379,
+ "rcv_win_max": 24316,
+ "small_header_bytes": 16,
+ "header_to_payload_gap_us_median": 17.1661376953125
+}

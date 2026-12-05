@@ -1,0 +1,34 @@
+omnikv-transfer (TCP), 67108864 B (65536 KiB) transfers, 32 timed + 1 warmup iterations
+B/W 2.986274 GB/s | Avg Lat 22472.4 us | post 3.6 us | post->completion 22468.4 us (p99 24434.0 us)
+
+CPU accounting from 0.0 s of transfers (2.06 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+
+no socket snapshots (observers disabled, or the run was too short)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +101566     segments sent
+  Tcp.InSegs         +101532     segments received
+  Tcp.OutRsts        +1          resets sent
+  Tcp.AttemptFails   +1          connect failures
+  IpExt.InNoECTPkts                +101532
+  IpExt.InOctets                   +2219926933
+  IpExt.OutOctets                  +2219981479
+  TcpExt.TCPBacklogCoalesce        +70
+  TcpExt.TCPDelivered              +67711
+  TcpExt.TCPHPAcks                 +33625
+  TcpExt.TCPHPHits                 +67623
+  TcpExt.TCPHystartTrainCwnd       +18
+  TcpExt.TCPHystartTrainDetect     +1
+  TcpExt.TCPOrigDataSent           +67709
+  TcpExt.TCPPureAcks               +178
+  TcpExt.TCPRcvCoalesce            +105
+  cgroup cpu.stat: nr_periods +19
+  interrupts on the benchmark CPUs 4-10: LOC 1356 (41.09/iter), RES 687 (20.82/iter), CAL 5 (0.15/iter), TLB 17 (0.52/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 101479 (3075.12/iter), NET_TX 1 (0.03/iter), TIMER 646 (19.58/iter), SCHED 459 (13.91/iter)
+
+Per-iteration latency (post + post->completion), 32 iterations: min 21822 us, p1 21823, p50 22185, p90 23957, p99 24435, max 24437; mean 22472 us, stdev 721 us
+  deciles (x p50): p10 0.99  p20 1.00  p30 1.00  p40 1.00  p50 1.00  p60 1.00  p70 1.01  p80 1.02  p90 1.08
+  worst iterations (index: us, x p50): #16: 24437 (1.1x), #0: 24431 (1.1x), #25: 24209 (1.1x), #8: 24097 (1.1x), #15: 22696 (1.0x)
+  iterations above 1.5x p50: 0 of 32
+  p50 / max per time-ordered bucket (us): 24431/24431 21928/21928 21822/21822 22203/22203 22531/22531 22475/22475 22500/22500 22523/22523 24097/24097 22509/22509 22565/22565 22134/22134 22101/22101 22210/22210 22158/22158 22696/22696 24437/24437 21976/21976 22167/22167 22162/22162 21984/21984 22290/22290 22223/22223 22226/22226 22167/22167 24209/24209 22160/22160 22089/22089 22077/22077 21824/21824 22135/22135 22096/22096

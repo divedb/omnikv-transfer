@@ -1,0 +1,56 @@
+{
+ "run": "nixl_4096",
+ "engine": "nixl",
+ "label": "NIXL (UCX/TCP)",
+ "block_size": 4096,
+ "iterations": 4096,
+ "warmup_iterations": 1024,
+ "gib": 0.02,
+ "hooks": {
+  "initiator": {
+   "prefix": "",
+   "env": ""
+  },
+  "target": {
+   "prefix": "",
+   "env": ""
+  }
+ },
+ "bw_gbs": 0.151994,
+ "lat_us": 26.9,
+ "post_us": 9.8,
+ "tx_us": 17.1,
+ "tx_p99_us": 21.0,
+ "netstat_delta": {
+  "TcpExt.TCPHPHits": 25624,
+  "TcpExt.TCPPureAcks": 45,
+  "TcpExt.TCPHPAcks": 16050,
+  "TcpExt.TCPBacklogCoalesce": 24,
+  "TcpExt.TCPAbortOnData": 2,
+  "TcpExt.TCPAbortOnClose": 3,
+  "TcpExt.TCPRcvCoalesce": 6,
+  "TcpExt.TCPOrigDataSent": 25646,
+  "TcpExt.TCPDelivered": 25650,
+  "IpExt.InOctets": 23556598,
+  "IpExt.OutOctets": 23556598,
+  "IpExt.InNoECTPkts": 36688
+ },
+ "cgroup_throttled": 0,
+ "interrupts": {
+  "LOC": 949,
+  "RES": 10,
+  "CAL": 77,
+  "TLB": 160
+ },
+ "softirqs": {
+  "NET_RX": 32009,
+  "TIMER": 672,
+  "SCHED": 198
+ },
+ "tx_p50_us": 27.0,
+ "tx_p90_us": 28.0,
+ "tx_max_us": 120.0,
+ "tx_over_1.5x_p50": 2,
+ "tx_samples": 4096,
+ "tx_over_2x_p50": 2
+}

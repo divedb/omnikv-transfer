@@ -1,0 +1,3 @@
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu----- -----timestamp-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st                 CST
+ 5  0      0 6704512  81544 342985536    0    0     4    49    0    0  5  1 94  0  0 2026-12-05 00:27:19

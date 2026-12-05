@@ -1,0 +1,39 @@
+omnikv-transfer (TCP), 67108864 B (65536 KiB) transfers, 4 timed + 1 warmup iterations
+B/W 1.266575 GB/s | Avg Lat 52984.5 us | post 9.5 us | post->completion 52962.0 us (p99 54005.0 us)
+
+CPU accounting from 0.2 s of transfers (0.31 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+initiator    30935 yes       210     100     110      215      0.0     121      120         1   38988      0
+initiator    30936             0       0       0        0      0.0      55       55         0       1      0
+initiator    30978             0       0       0        0      0.0       0        0         0       0      0
+target       30953 yes       110       0     110      110      0.0      78       79         0   37491      0
+target       30968             0       0       0        0      0.0      45       45         0       1      0
+target       30977             0       0       0        0      0.0       0        0         0       0      0
+initiator: 0.21 CPU-s (0.10 user + 0.11 sys), 0.672 CPU-s per GiB, 99% of one CPU over the run; 175 voluntary + 1 involuntary context switches (35.2 per iteration)
+target: 0.11 CPU-s (0.00 user + 0.11 sys), 0.352 CPU-s per GiB, 52% of one CPU over the run; 124 voluntary + 0 involuntary context switches (24.8 per iteration)
+
+no socket snapshots (observers disabled, or the run was too short)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +15303      segments sent
+  Tcp.InSegs         +15303      segments received
+  IpExt.InNoECTPkts                +15303
+  IpExt.InOctets                   +336340365
+  IpExt.OutOctets                  +336340365
+  TcpExt.TCPBacklogCoalesce        +48
+  TcpExt.TCPDelivered              +10267
+  TcpExt.TCPHPAcks                 +2560
+  TcpExt.TCPHPHits                 +10160
+  TcpExt.TCPOrigDataSent           +10265
+  TcpExt.TCPPureAcks               +2426
+  TcpExt.TCPRcvCoalesce            +3676
+  TcpExt.TCPWantZeroWindowAdv      +1
+  cgroup cpu.stat: nr_periods +13
+  interrupts on the benchmark CPUs 4-10: LOC 1455 (291.00/iter), RES 92 (18.40/iter), CAL 128 (25.60/iter), TLB 140 (28.00/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 15151 (3030.20/iter), NET_TX 0 (0.00/iter), TIMER 1179 (235.80/iter), SCHED 608 (121.60/iter)
+
+Per-iteration post->completion time, 4 iterations: min 50641 us, p1 50722, p50 53601, p90 53967, p99 54001, max 54005; mean 52962 us, stdev 1364 us
+  deciles (x p50): p10 0.96  p20 0.97  p30 0.99  p40 1.00  p50 1.00  p60 1.00  p70 1.01  p80 1.01  p90 1.01
+  worst iterations (index: us, x p50): #0: 54005 (1.0x), #1: 53877 (1.0x), #2: 53325 (1.0x), #3: 50641 (0.9x)
+  iterations above 1.5x p50: 0 of 4
+  p50 / max per time-ordered bucket (us): 54005/54005 53877/53877 53325/53325 50641/50641

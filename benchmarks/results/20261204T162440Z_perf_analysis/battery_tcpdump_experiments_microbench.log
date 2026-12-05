@@ -1,0 +1,236 @@
+== 16:54:04 /home/gc/scratch/perf-analysis-20261205/tcpdump/omnikv_4096
+  omnikv 4.0K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4096 1 0.248000 16.5 0.0 0.0 2.3 4.0 14.1 18.0 
+Traceback (most recent call last):
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 175, in <module>
+    main()
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 71, in main
+    packets = parse(os.path.join(run, "packets.txt"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 42, in parse
+    rest = m.group(8)
+           ^^^^^^^^^^
+IndexError: no such group
+== 16:54:08 /home/gc/scratch/perf-analysis-20261205/tcpdump/nixl_4096
+  nixl 4.0K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4096 1 0.151994 26.9 5.0 5.0 9.8 12.0 17.1 21.0 
+Traceback (most recent call last):
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 175, in <module>
+    main()
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 71, in main
+    packets = parse(os.path.join(run, "packets.txt"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 42, in parse
+    rest = m.group(8)
+           ^^^^^^^^^^
+IndexError: no such group
+== 16:54:13 /home/gc/scratch/perf-analysis-20261205/tcpdump/omnikv_67108864
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 2.986274 22472.4 0.0 0.0 3.6 26.0 22468.4 24434.0 
+Traceback (most recent call last):
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 175, in <module>
+    main()
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 71, in main
+    packets = parse(os.path.join(run, "packets.txt"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 42, in parse
+    rest = m.group(8)
+           ^^^^^^^^^^
+IndexError: no such group
+== 16:54:17 /home/gc/scratch/perf-analysis-20261205/tcpdump/nixl_67108864
+  nixl 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.766709 17816.3 9.0 9.0 17786.3 32856.0 29.0 36.0 
+Traceback (most recent call last):
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 175, in <module>
+    main()
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 71, in main
+    packets = parse(os.path.join(run, "packets.txt"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/analyze_capture.py", line 42, in parse
+    rest = m.group(8)
+           ^^^^^^^^^^
+IndexError: no such group
+== 16:54:22 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_524288_plain
+  omnikv 512K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =524288 1 3.771209 139.0 0.0 0.0 2.4 5.0 136.6 145.0 
+   B/W 3.771209 GB/s | Avg Lat 139.0 us | post 2.4 us | post->completion 136.6 us (p99 145.0 us)
+   initiator: 17.82 CPU-s (8.97 user + 8.85 sys), 0.548 CPU-s per GiB, 198% of one CPU over the run; 49227 voluntary + 402 involuntary context switches (0.7 per iteration)
+   target: 6.27 CPU-s (0.13 user + 6.14 sys), 0.193 CPU-s per GiB, 70% of one CPU over the run; 618105 voluntary + -3 involuntary context switches (9.3 per iteration)
+== 16:54:33 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_524288_stash1
+  omnikv 512K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =524288 1 3.766418 139.2 0.0 0.0 2.3 5.0 136.9 142.0 
+   B/W 3.766418 GB/s | Avg Lat 139.2 us | post 2.3 us | post->completion 136.9 us (p99 142.0 us)
+   initiator: 18.26 CPU-s (9.30 user + 8.96 sys), 0.562 CPU-s per GiB, 198% of one CPU over the run; 45536 voluntary + 371 involuntary context switches (0.7 per iteration)
+   target: 6.26 CPU-s (0.18 user + 6.08 sys), 0.193 CPU-s per GiB, 68% of one CPU over the run; 582883 voluntary + -1 involuntary context switches (8.8 per iteration)
+   exit: buffered_calls 532480 (34896609280 bytes) in 532480 sendmsg syscalls, 532480 batches; chunk 65536, max_stash 1
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1
+== 16:54:44 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_524288_stash2
+  omnikv 512K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =524288 1 3.989617 131.4 1.0 1.0 2.4 4.0 129.0 136.0 
+   B/W 3.989617 GB/s | Avg Lat 131.4 us | post 2.4 us | post->completion 129.0 us (p99 136.0 us)
+   initiator: 15.42 CPU-s (7.78 user + 7.64 sys), 0.474 CPU-s per GiB, 199% of one CPU over the run; 41364 voluntary + 406 involuntary context switches (0.6 per iteration)
+   target: 5.29 CPU-s (0.17 user + 5.12 sys), 0.163 CPU-s per GiB, 68% of one CPU over the run; 530719 voluntary + 86 involuntary context switches (8.0 per iteration)
+   exit: buffered_calls 532480 (34896609280 bytes) in 266240 sendmsg syscalls, 266240 batches; chunk 65536, max_stash 2
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 2
+== 16:54:55 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_524288_stash16
+  omnikv 512K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =524288 1 4.267510 122.9 0.0 0.0 2.5 4.0 120.4 126.0 
+   B/W 4.267510 GB/s | Avg Lat 122.9 us | post 2.5 us | post->completion 120.4 us (p99 126.0 us)
+   initiator: 14.99 CPU-s (7.54 user + 7.45 sys), 0.461 CPU-s per GiB, 199% of one CPU over the run; 49160 voluntary + 365 involuntary context switches (0.7 per iteration)
+   target: 5.14 CPU-s (0.11 user + 5.03 sys), 0.158 CPU-s per GiB, 68% of one CPU over the run; 25856 voluntary + 42 involuntary context switches (0.4 per iteration)
+   exit: buffered_calls 532480 (34896609280 bytes) in 66560 sendmsg syscalls, 66560 batches; chunk 65536, max_stash 16
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 16
+== 16:55:05 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_524288_stash1024
+  omnikv 512K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =524288 1 4.300380 121.9 0.0 0.0 2.3 4.0 119.6 126.0 
+   B/W 4.300380 GB/s | Avg Lat 121.9 us | post 2.3 us | post->completion 119.6 us (p99 126.0 us)
+   initiator: 15.00 CPU-s (7.53 user + 7.47 sys), 0.462 CPU-s per GiB, 199% of one CPU over the run; 45252 voluntary + 430 involuntary context switches (0.7 per iteration)
+   target: 5.22 CPU-s (0.17 user + 5.05 sys), 0.161 CPU-s per GiB, 69% of one CPU over the run; 590076 voluntary + 62 involuntary context switches (8.9 per iteration)
+   exit: buffered_calls 532480 (34896609280 bytes) in 66560 sendmsg syscalls, 66560 batches; chunk 65536, max_stash 1024
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1024
+== 16:55:15 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_524288_plain2
+  omnikv 512K: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =524288 1 3.745868 140.0 1.0 1.0 2.5 5.0 137.4 170.0 
+   B/W 3.745868 GB/s | Avg Lat 140.0 us | post 2.5 us | post->completion 137.4 us (p99 170.0 us)
+   initiator: 17.08 CPU-s (8.58 user + 8.50 sys), 0.526 CPU-s per GiB, 198% of one CPU over the run; 43966 voluntary + 413 involuntary context switches (0.7 per iteration)
+   target: 6.11 CPU-s (0.19 user + 5.92 sys), 0.188 CPU-s per GiB, 71% of one CPU over the run; 588646 voluntary + 122 involuntary context switches (8.8 per iteration)
+== 16:55:26 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_1048576_plain
+  omnikv 1.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =1048576 1 3.536110 296.5 0.0 0.0 2.8 5.0 293.7 369.0 
+   B/W 3.536110 GB/s | Avg Lat 296.5 us | post 2.8 us | post->completion 293.7 us (p99 369.0 us)
+   initiator: 19.75 CPU-s (9.94 user + 9.81 sys), 0.598 CPU-s per GiB, 199% of one CPU over the run; 23340 voluntary + 406 involuntary context switches (0.7 per iteration)
+   target: 6.59 CPU-s (0.10 user + 6.49 sys), 0.200 CPU-s per GiB, 66% of one CPU over the run; 33300 voluntary + 124 involuntary context switches (1.0 per iteration)
+== 16:55:38 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_1048576_stash1
+  omnikv 1.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =1048576 1 3.567934 293.9 0.0 0.0 2.8 5.0 291.1 346.0 
+   B/W 3.567934 GB/s | Avg Lat 293.9 us | post 2.8 us | post->completion 291.1 us (p99 346.0 us)
+   initiator: 18.05 CPU-s (9.17 user + 8.88 sys), 0.547 CPU-s per GiB, 199% of one CPU over the run; 22197 voluntary + 397 involuntary context switches (0.7 per iteration)
+   target: 6.07 CPU-s (0.10 user + 5.97 sys), 0.184 CPU-s per GiB, 67% of one CPU over the run; 556580 voluntary + 111 involuntary context switches (16.5 per iteration)
+   exit: buffered_calls 540672 (35433480192 bytes) in 540672 sendmsg syscalls, 540672 batches; chunk 65536, max_stash 1
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1
+== 16:55:49 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_1048576_stash2
+  omnikv 1.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =1048576 1 3.787741 276.8 0.0 0.0 2.6 5.0 274.2 284.0 
+   B/W 3.787741 GB/s | Avg Lat 276.8 us | post 2.6 us | post->completion 274.2 us (p99 284.0 us)
+   initiator: 18.37 CPU-s (9.18 user + 9.19 sys), 0.557 CPU-s per GiB, 199% of one CPU over the run; 20951 voluntary + 425 involuntary context switches (0.6 per iteration)
+   target: 6.25 CPU-s (0.16 user + 6.09 sys), 0.189 CPU-s per GiB, 68% of one CPU over the run; 558584 voluntary + -2 involuntary context switches (16.5 per iteration)
+   exit: buffered_calls 540672 (35433480192 bytes) in 270336 sendmsg syscalls, 270336 batches; chunk 65536, max_stash 2
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 2
+== 16:56:00 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_1048576_stash16
+  omnikv 1.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =1048576 1 4.122113 254.4 0.0 0.0 2.7 5.0 251.7 261.0 
+   B/W 4.122113 GB/s | Avg Lat 254.4 us | post 2.7 us | post->completion 251.7 us (p99 261.0 us)
+   initiator: 16.69 CPU-s (8.35 user + 8.34 sys), 0.506 CPU-s per GiB, 199% of one CPU over the run; 24150 voluntary + 460 involuntary context switches (0.7 per iteration)
+   target: 5.77 CPU-s (0.10 user + 5.67 sys), 0.175 CPU-s per GiB, 69% of one CPU over the run; 577804 voluntary + 76 involuntary context switches (17.1 per iteration)
+   exit: buffered_calls 540672 (35433480192 bytes) in 33792 sendmsg syscalls, 33792 batches; chunk 65536, max_stash 16
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 16
+== 16:56:11 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_1048576_stash1024
+  omnikv 1.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =1048576 1 4.146994 252.9 0.0 0.0 2.7 4.0 250.1 258.0 
+   B/W 4.146994 GB/s | Avg Lat 252.9 us | post 2.7 us | post->completion 250.1 us (p99 258.0 us)
+   initiator: 15.44 CPU-s (7.73 user + 7.71 sys), 0.468 CPU-s per GiB, 199% of one CPU over the run; 23105 voluntary + 348 involuntary context switches (0.7 per iteration)
+   target: 5.35 CPU-s (0.12 user + 5.23 sys), 0.162 CPU-s per GiB, 69% of one CPU over the run; 543464 voluntary + 48 involuntary context switches (16.1 per iteration)
+   exit: buffered_calls 540672 (35433480192 bytes) in 33792 sendmsg syscalls, 33792 batches; chunk 65536, max_stash 1024
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1024
+== 16:56:21 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_1048576_plain2
+  omnikv 1.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =1048576 1 3.542303 296.0 0.0 0.0 2.7 5.0 293.3 337.0 
+   B/W 3.542303 GB/s | Avg Lat 296.0 us | post 2.7 us | post->completion 293.3 us (p99 337.0 us)
+   initiator: 18.82 CPU-s (9.41 user + 9.41 sys), 0.570 CPU-s per GiB, 199% of one CPU over the run; 22396 voluntary + 393 involuntary context switches (0.7 per iteration)
+   target: 6.30 CPU-s (0.10 user + 6.20 sys), 0.191 CPU-s per GiB, 67% of one CPU over the run; 552240 voluntary + 105 involuntary context switches (16.3 per iteration)
+== 16:56:33 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_4194304_plain
+  omnikv 4.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4194304 1 3.461519 1211.7 0.0 0.0 3.6 9.0 1208.1 1322.0 
+   B/W 3.461519 GB/s | Avg Lat 1211.7 us | post 3.6 us | post->completion 1208.1 us (p99 1322.0 us)
+   initiator: 8.40 CPU-s (4.23 user + 4.17 sys), 0.517 CPU-s per GiB, 200% of one CPU over the run; 2756 voluntary + 158 involuntary context switches (0.7 per iteration)
+   target: 2.86 CPU-s (0.03 user + 2.83 sys), 0.176 CPU-s per GiB, 68% of one CPU over the run; -35579 voluntary + -10 involuntary context switches (-8.6 per iteration)
+== 16:56:39 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_4194304_stash1
+  omnikv 4.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4194304 1 3.531467 1187.7 0.0 0.0 3.0 6.0 1184.6 1229.0 
+   B/W 3.531467 GB/s | Avg Lat 1187.7 us | post 3.0 us | post->completion 1184.6 us (p99 1229.0 us)
+   initiator: 9.21 CPU-s (4.65 user + 4.56 sys), 0.567 CPU-s per GiB, 199% of one CPU over the run; 2702 voluntary + 169 involuntary context switches (0.7 per iteration)
+   target: 2.99 CPU-s (0.02 user + 2.97 sys), 0.184 CPU-s per GiB, 65% of one CPU over the run; 3883 voluntary + 48 involuntary context switches (0.9 per iteration)
+   exit: buffered_calls 266240 (17448304640 bytes) in 266240 sendmsg syscalls, 266240 batches; chunk 65536, max_stash 1
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1
+== 16:56:46 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_4194304_stash2
+  omnikv 4.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4194304 1 3.677168 1140.6 0.0 0.0 3.3 7.0 1137.2 1246.0 
+   B/W 3.677168 GB/s | Avg Lat 1140.6 us | post 3.3 us | post->completion 1137.2 us (p99 1246.0 us)
+   initiator: 7.98 CPU-s (4.01 user + 3.97 sys), 0.491 CPU-s per GiB, 199% of one CPU over the run; 2640 voluntary + 161 involuntary context switches (0.7 per iteration)
+   target: 2.75 CPU-s (0.04 user + 2.71 sys), 0.169 CPU-s per GiB, 68% of one CPU over the run; 221300 voluntary + 80 involuntary context switches (53.2 per iteration)
+   exit: buffered_calls 266240 (17448304640 bytes) in 133120 sendmsg syscalls, 133120 batches; chunk 65536, max_stash 2
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 2
+== 16:56:52 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_4194304_stash16
+  omnikv 4.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4194304 1 3.904889 1074.1 1.0 1.0 3.1 7.0 1071.0 1194.0 
+   B/W 3.904889 GB/s | Avg Lat 1074.1 us | post 3.1 us | post->completion 1071.0 us (p99 1194.0 us)
+   initiator: 8.26 CPU-s (4.15 user + 4.11 sys), 0.508 CPU-s per GiB, 199% of one CPU over the run; 2278 voluntary + 177 involuntary context switches (0.6 per iteration)
+   target: 2.75 CPU-s (0.06 user + 2.69 sys), 0.169 CPU-s per GiB, 66% of one CPU over the run; 261836 voluntary + 18 involuntary context switches (62.9 per iteration)
+   exit: buffered_calls 266240 (17448304640 bytes) in 16640 sendmsg syscalls, 16640 batches; chunk 65536, max_stash 16
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 16
+== 16:56:58 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_4194304_stash1024
+  omnikv 4.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4194304 1 3.958177 1059.7 0.0 0.0 3.5 9.0 1056.1 1110.0 
+   B/W 3.958177 GB/s | Avg Lat 1059.7 us | post 3.5 us | post->completion 1056.1 us (p99 1110.0 us)
+   initiator: 7.97 CPU-s (3.99 user + 3.98 sys), 0.490 CPU-s per GiB, 199% of one CPU over the run; 2929 voluntary + 150 involuntary context switches (0.7 per iteration)
+   target: 2.73 CPU-s (0.05 user + 2.68 sys), 0.168 CPU-s per GiB, 68% of one CPU over the run; 247849 voluntary + 32 involuntary context switches (59.6 per iteration)
+   exit: buffered_calls 266240 (17448304640 bytes) in 4160 sendmsg syscalls, 4160 batches; chunk 65536, max_stash 1024
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1024
+== 16:57:04 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_4194304_plain2
+  omnikv 4.0M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =4194304 1 3.424123 1224.9 1.0 1.0 3.5 9.0 1221.4 1383.0 
+   B/W 3.424123 GB/s | Avg Lat 1224.9 us | post 3.5 us | post->completion 1221.4 us (p99 1383.0 us)
+   initiator: 9.25 CPU-s (4.65 user + 4.60 sys), 0.569 CPU-s per GiB, 200% of one CPU over the run; 2827 voluntary + 251 involuntary context switches (0.7 per iteration)
+   target: 3.12 CPU-s (0.03 user + 3.09 sys), 0.192 CPU-s per GiB, 67% of one CPU over the run; 3792 voluntary + -2 involuntary context switches (0.9 per iteration)
+== 16:57:11 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_plain
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.104079 21619.6 0.0 0.0 4.0 14.0 21615.5 30141.0 
+   B/W 3.104079 GB/s | Avg Lat 21619.6 us | post 4.0 us | post->completion 21615.5 us (p99 30141.0 us)
+   initiator: 43.76 CPU-s (22.00 user + 21.76 sys), 0.673 CPU-s per GiB, 200% of one CPU over the run; 453 voluntary + 715 involuntary context switches (1.1 per iteration)
+   target: 18.73 CPU-s (0.11 user + 18.62 sys), 0.288 CPU-s per GiB, 85% of one CPU over the run; 962078 voluntary + 278 involuntary context switches (925.3 per iteration)
+== 16:57:35 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_stash1
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.050402 22000.0 1.0 1.0 3.2 14.0 21996.7 28735.0 
+   B/W 3.050402 GB/s | Avg Lat 22000.0 us | post 3.2 us | post->completion 21996.7 us (p99 28735.0 us)
+   initiator: 44.60 CPU-s (22.57 user + 22.03 sys), 0.686 CPU-s per GiB, 200% of one CPU over the run; 356 voluntary + 791 involuntary context switches (1.1 per iteration)
+   target: 18.83 CPU-s (0.11 user + 18.72 sys), 0.290 CPU-s per GiB, 84% of one CPU over the run; 976683 voluntary + 289 involuntary context switches (939.4 per iteration)
+   exit: buffered_calls 1064960 (69793218560 bytes) in 1064960 sendmsg syscalls, 1064960 batches; chunk 65536, max_stash 1
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1
+== 16:58:00 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_stash2
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.299025 20342.0 0.0 0.0 2.8 10.0 20339.1 29059.0 
+   B/W 3.299025 GB/s | Avg Lat 20342.0 us | post 2.8 us | post->completion 20339.1 us (p99 29059.0 us)
+   initiator: 40.23 CPU-s (20.24 user + 19.99 sys), 0.619 CPU-s per GiB, 200% of one CPU over the run; 303 voluntary + 746 involuntary context switches (1.0 per iteration)
+   target: 17.65 CPU-s (0.17 user + 17.48 sys), 0.272 CPU-s per GiB, 88% of one CPU over the run; -42018 voluntary + 204 involuntary context switches (-40.2 per iteration)
+   exit: buffered_calls 1064960 (69793218560 bytes) in 532480 sendmsg syscalls, 532480 batches; chunk 65536, max_stash 2
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 2
+== 16:58:22 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_stash16
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.545425 18928.3 1.0 1.0 2.8 10.0 18925.4 26860.0 
+   B/W 3.545425 GB/s | Avg Lat 18928.3 us | post 2.8 us | post->completion 18925.4 us (p99 26860.0 us)
+   initiator: 38.71 CPU-s (19.44 user + 19.27 sys), 0.596 CPU-s per GiB, 200% of one CPU over the run; 348 voluntary + 674 involuntary context switches (1.0 per iteration)
+   target: 16.41 CPU-s (0.13 user + 16.28 sys), 0.252 CPU-s per GiB, 85% of one CPU over the run; 952832 voluntary + 74 involuntary context switches (916.3 per iteration)
+   exit: buffered_calls 1064960 (69793218560 bytes) in 66560 sendmsg syscalls, 66560 batches; chunk 65536, max_stash 16
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 16
+== 16:58:44 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_stash1024
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.676930 18251.3 0.0 0.0 2.9 13.0 18248.4 27191.0 
+   B/W 3.676930 GB/s | Avg Lat 18251.3 us | post 2.9 us | post->completion 18248.4 us (p99 27191.0 us)
+   initiator: 35.81 CPU-s (18.02 user + 17.79 sys), 0.551 CPU-s per GiB, 200% of one CPU over the run; 318 voluntary + 552 involuntary context switches (0.8 per iteration)
+   target: 15.56 CPU-s (0.09 user + 15.47 sys), 0.239 CPU-s per GiB, 87% of one CPU over the run; 740466 voluntary + 114 involuntary context switches (712.1 per iteration)
+   exit: buffered_calls 1064960 (69793218560 bytes) in 1040 sendmsg syscalls, 1040 batches; chunk 65536, max_stash 1024
+   exit: buffered_calls 0 (0 bytes) in 0 sendmsg syscalls, 0 batches; chunk 65536, max_stash 1024
+== 16:59:04 /home/gc/scratch/perf-analysis-20261205/experiments/omnikv_67108864_plain2
+  omnikv 64M: block batch bw_gbs lat_us prep p99prep post p99post tx p99tx =67108864 1 3.069866 21860.5 0.0 0.0 3.7 13.0 21856.7 28510.0 
+   B/W 3.069866 GB/s | Avg Lat 21860.5 us | post 3.7 us | post->completion 21856.7 us (p99 28510.0 us)
+   initiator: 44.69 CPU-s (22.45 user + 22.24 sys), 0.688 CPU-s per GiB, 200% of one CPU over the run; 413 voluntary + 755 involuntary context switches (1.1 per iteration)
+   target: 19.09 CPU-s (0.15 user + 18.94 sys), 0.294 CPU-s per GiB, 85% of one CPU over the run; 966267 voluntary + -3 involuntary context switches (929.1 per iteration)
+   msg=4194304 chunk=65536 recv=0:3.012 GB/s, sender 0.350 CPU-s/GiB, receiver 0.294 CPU-s/GiB
+   msg=4194304 chunk=65536 recv=1048576:2.887 GB/s, sender 0.364 CPU-s/GiB, receiver 0.301 CPU-s/GiB
+   msg=4194304 chunk=65483 recv=0:3.348 GB/s, sender 0.315 CPU-s/GiB, receiver 0.265 CPU-s/GiB
+   msg=4194304 chunk=65483 recv=1048576:3.342 GB/s, sender 0.315 CPU-s/GiB, receiver 0.266 CPU-s/GiB
+   msg=4194304 chunk=65472 recv=0:3.374 GB/s, sender 0.312 CPU-s/GiB, receiver 0.264 CPU-s/GiB
+   msg=4194304 chunk=65472 recv=1048576:3.343 GB/s, sender 0.315 CPU-s/GiB, receiver 0.266 CPU-s/GiB
+   msg=4194304 chunk=32768 recv=0:2.634 GB/s, sender 0.401 CPU-s/GiB, receiver 0.328 CPU-s/GiB
+   msg=4194304 chunk=32768 recv=1048576:2.630 GB/s, sender 0.401 CPU-s/GiB, receiver 0.329 CPU-s/GiB
+   msg=4194304 chunk=131072 recv=0:3.141 GB/s, sender 0.335 CPU-s/GiB, receiver 0.286 CPU-s/GiB
+   msg=4194304 chunk=131072 recv=1048576:3.074 GB/s, sender 0.341 CPU-s/GiB, receiver 0.288 CPU-s/GiB
+   msg=4194304 chunk=262144 recv=0:3.266 GB/s, sender 0.322 CPU-s/GiB, receiver 0.272 CPU-s/GiB
+   msg=4194304 chunk=262144 recv=1048576:3.266 GB/s, sender 0.322 CPU-s/GiB, receiver 0.270 CPU-s/GiB
+   msg=4194304 chunk=1048576 recv=0:3.374 GB/s, sender 0.312 CPU-s/GiB, receiver 0.263 CPU-s/GiB
+   msg=4194304 chunk=1048576 recv=1048576:3.385 GB/s, sender 0.310 CPU-s/GiB, receiver 0.261 CPU-s/GiB
+   msg=4194304 chunk=16777216 recv=0:3.465 GB/s, sender 0.303 CPU-s/GiB, receiver 0.261 CPU-s/GiB
+   msg=4194304 chunk=16777216 recv=1048576:3.485 GB/s, sender 0.301 CPU-s/GiB, receiver 0.262 CPU-s/GiB
+   msg=4194304 chunk=0 recv=0:3.431 GB/s, sender 0.306 CPU-s/GiB, receiver 0.263 CPU-s/GiB
+   msg=4194304 chunk=0 recv=1048576:3.459 GB/s, sender 0.303 CPU-s/GiB, receiver 0.262 CPU-s/GiB
+   msg=67108864 chunk=65536 recv=0:2.873 GB/s, sender 0.366 CPU-s/GiB, receiver 0.299 CPU-s/GiB
+   msg=67108864 chunk=65536 recv=1048576:2.965 GB/s, sender 0.354 CPU-s/GiB, receiver 0.297 CPU-s/GiB
+   msg=67108864 chunk=65483 recv=0:3.270 GB/s, sender 0.322 CPU-s/GiB, receiver 0.266 CPU-s/GiB
+   msg=67108864 chunk=65483 recv=1048576:3.272 GB/s, sender 0.322 CPU-s/GiB, receiver 0.266 CPU-s/GiB
+   msg=67108864 chunk=65472 recv=0:3.202 GB/s, sender 0.328 CPU-s/GiB, receiver 0.270 CPU-s/GiB
+   msg=67108864 chunk=65472 recv=1048576:3.193 GB/s, sender 0.328 CPU-s/GiB, receiver 0.272 CPU-s/GiB
+   msg=67108864 chunk=32768 recv=0:2.600 GB/s, sender 0.406 CPU-s/GiB, receiver 0.329 CPU-s/GiB
+   msg=67108864 chunk=32768 recv=1048576:2.598 GB/s, sender 0.406 CPU-s/GiB, receiver 0.329 CPU-s/GiB
+   msg=67108864 chunk=131072 recv=0:3.148 GB/s, sender 0.333 CPU-s/GiB, receiver 0.284 CPU-s/GiB
+   msg=67108864 chunk=131072 recv=1048576:3.154 GB/s, sender 0.332 CPU-s/GiB, receiver 0.284 CPU-s/GiB
+   msg=67108864 chunk=262144 recv=0:3.264 GB/s, sender 0.323 CPU-s/GiB, receiver 0.273 CPU-s/GiB
+   msg=67108864 chunk=262144 recv=1048576:3.226 GB/s, sender 0.325 CPU-s/GiB, receiver 0.275 CPU-s/GiB
+   msg=67108864 chunk=1048576 recv=0:3.436 GB/s, sender 0.306 CPU-s/GiB, receiver 0.263 CPU-s/GiB
+   msg=67108864 chunk=1048576 recv=1048576:3.351 GB/s, sender 0.314 CPU-s/GiB, receiver 0.266 CPU-s/GiB
+   msg=67108864 chunk=16777216 recv=0:3.567 GB/s, sender 0.295 CPU-s/GiB, receiver 0.256 CPU-s/GiB
+   msg=67108864 chunk=16777216 recv=1048576:3.476 GB/s, sender 0.302 CPU-s/GiB, receiver 0.261 CPU-s/GiB
+   msg=67108864 chunk=0 recv=0:3.494 GB/s, sender 0.301 CPU-s/GiB, receiver 0.257 CPU-s/GiB
+   msg=67108864 chunk=0 recv=1048576:3.464 GB/s, sender 0.303 CPU-s/GiB, receiver 0.261 CPU-s/GiB

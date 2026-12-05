@@ -1,0 +1,70 @@
+==================== initiator: nixl_4096_timeline  (52322 traced calls)
+thread  calls  wall(s)  top calls
+29203   52215    1.468  futex x22 (0.966s), epoll_wait x25558 (0.197s), sendmsg x15362 (0.181s), recvfrom x7739 (0.084s), read x1567 (0.017s), socket x1788 (0.016s)
+29205      59    2.989  epoll_wait x29 (2.989s), sendto x5 (0.000s), recvfrom x18 (0.000s), futex x6 (0.000s), accept x1 (0.000s)
+I/O calls (asked = requested bytes, got = bytes returned; strace inflates the times):
+  fd 1 write     asked          ?  x47      got   3,809 B  avg     10.4 us  max      28.0 us  total 0.000 s
+  fd 3 read      asked          ?  x285     got 202,910 B  avg     14.8 us  max      42.0 us  total 0.004 s
+  fd 7 recvmsg   asked      4 KiB  x8       got   5,744 B  avg     12.9 us  max      17.0 us  total 0.000 s
+  fd 8 read      asked          ?  x719     got   6,576 B  avg      9.7 us  max      31.0 us  total 0.007 s
+  fd 12 recvmsg   asked      4 KiB  x4       got   2,872 B  avg     11.2 us  max      13.0 us  total 0.000 s
+  fd 14 recvmsg   asked      4 KiB  x4       got   2,872 B  avg     10.5 us  max      12.0 us  total 0.000 s
+  fd 16 read      asked          ?  x58      got  14,592 B  avg      9.1 us  max      12.0 us  total 0.001 s
+  fd 16 recvmsg   asked      4 KiB  x4       got   2,872 B  avg      9.7 us  max      12.0 us  total 0.000 s
+  fd 18 recvmsg   asked      4 KiB  x4       got   2,872 B  avg      9.2 us  max      12.0 us  total 0.000 s
+  fd 20 read      asked          ?  x80      got  22,656 B  avg      9.1 us  max      14.0 us  total 0.001 s
+  fd 22 read      asked          ?  x23      got   8,448 B  avg     10.6 us  max      19.0 us  total 0.000 s
+  fd 24 recvfrom  asked        4 B  x9       got      36 B  avg      8.4 us  max      11.0 us  total 0.000 s
+  fd 25 read      asked          ?  x249     got    93 KiB  avg     11.4 us  max      19.0 us  total 0.003 s
+  fd 26 recvfrom  asked   65,541 B  x7733    got  92,304 B  avg     10.8 us  max      24.0 us  total 0.084 s
+  fd 26 sendmsg   asked    4,121 B  x5120    got 20605 KiB  avg     12.4 us  max      35.0 us  total 0.064 s
+  fd 26 sendmsg   asked       25 B  x5120    got   125 KiB  avg     11.1 us  max      23.0 us  total 0.057 s
+  fd 26 sendmsg   asked       64 B  x5120    got   320 KiB  avg     11.8 us  max      37.0 us  total 0.060 s
+  fd 27 read      asked          ?  x143     got  54,961 B  avg     10.0 us  max      17.0 us  total 0.001 s
+  fd 27 writev    asked    8,194 B  x13      got 106,522 B  avg     15.0 us  max      17.0 us  total 0.000 s
+  fd 27 writev    asked    8,191 B  x6       got  49,146 B  avg     14.7 us  max      22.0 us  total 0.000 s
+  fd 27 writev    asked      8 KiB  x5       got    40 KiB  avg     14.0 us  max      17.0 us  total 0.000 s
+  fd 27 writev    asked    8,202 B  x3       got  24,606 B  avg     15.7 us  max      22.0 us  total 0.000 s
+  fd 27 writev    asked    8,195 B  x3       got  24,585 B  avg     14.7 us  max      16.0 us  total 0.000 s
+  fd 27 writev    asked    8,200 B  x1       got   8,200 B  avg     23.0 us  max      23.0 us  total 0.000 s
+data thread 29203: 3.476 s from its first to its last I/O call: 8.2% in I/O calls, 33.6% in waits (epoll, futex, sleep, yield), 58.3% between calls (user space, or runnable and not running)
+transfers on fd 26 split at a <= 64 B header: 10243
+    53,654 B in   175 I/O calls (? x171, 65,541 B x2, 42 B x1, 66 B x1); EAGAIN x0, waits x116;   72.263 ms,   1.750 ms of it in the I/O calls
+     4,165 B in     3 I/O calls (9 B x1, 65,541 B x1, 4,121 B x1); EAGAIN x0, waits x8;    0.341 ms,   0.047 ms of it in the I/O calls
+     4,674 B in    16 I/O calls (? x13, 65,541 B x2, 25 B x1); EAGAIN x0, waits x5;    7.035 ms,   0.172 ms of it in the I/O calls
+     4,251 B in     3 I/O calls (64 B x1, 65,541 B x1, 4,121 B x1); EAGAIN x0, waits x2;    0.202 ms,   0.064 ms of it in the I/O calls
+        43 B in     2 I/O calls (25 B x1, 65,541 B x1); EAGAIN x0, waits x3;    0.123 ms,   0.022 ms of it in the I/O calls
+     4,185 B in     2 I/O calls (64 B x1, 4,121 B x1); EAGAIN x0, waits x1;    0.073 ms,   0.024 ms of it in the I/O calls
+  median of the middle 10241: 0.102 ms per transfer, 2 I/O calls
+==================== target: nixl_4096_timeline  (54757 traced calls)
+thread  calls  wall(s)  top calls
+29227   54652    0.595  epoll_wait x31230 (0.240s), sendto x10270 (0.128s), recvfrom x10272 (0.115s), futex x18 (0.081s), read x1422 (0.014s), socket x1366 (0.013s)
+29250      51    1.986  epoll_wait x25 (1.986s), sendto x9 (0.000s), recvfrom x10 (0.000s), futex x5 (0.000s), socket x1 (0.000s), poll x1 (0.000s)
+I/O calls (asked = requested bytes, got = bytes returned; strace inflates the times):
+  fd 3 read      asked          ?  x289     got 205,878 B  avg     13.0 us  max      33.0 us  total 0.004 s
+  fd 7 recvmsg   asked      4 KiB  x8       got   5,744 B  avg      9.8 us  max      13.0 us  total 0.000 s
+  fd 8 read      asked          ?  x719     got   6,576 B  avg      8.1 us  max      17.0 us  total 0.006 s
+  fd 12 recvmsg   asked      4 KiB  x4       got   2,872 B  avg      9.2 us  max      11.0 us  total 0.000 s
+  fd 14 recvmsg   asked      4 KiB  x4       got   2,872 B  avg      9.5 us  max      11.0 us  total 0.000 s
+  fd 16 read      asked          ?  x58      got  14,592 B  avg      9.2 us  max      16.0 us  total 0.001 s
+  fd 16 recvmsg   asked      4 KiB  x4       got   2,872 B  avg     10.5 us  max      14.0 us  total 0.000 s
+  fd 18 recvmsg   asked      4 KiB  x4       got   2,872 B  avg      9.7 us  max      11.0 us  total 0.000 s
+  fd 20 read      asked          ?  x80      got  22,656 B  avg      9.2 us  max      11.0 us  total 0.001 s
+  fd 20 recvfrom  asked   65,541 B  x1       got       9 B  avg     10.0 us  max      10.0 us  total 0.000 s
+  fd 21 recvfrom  asked   65,541 B  x2       got     100 B  avg      9.0 us  max       9.0 us  total 0.000 s
+  fd 22 read      asked          ?  x23      got   8,448 B  avg      9.7 us  max      12.0 us  total 0.000 s
+  fd 22 recvfrom  asked   65,541 B  x4       got     144 B  avg      8.2 us  max       9.0 us  total 0.000 s
+  fd 23 recvfrom  asked   65,541 B  x3       got     109 B  avg      9.0 us  max      10.0 us  total 0.000 s
+  fd 24 read      asked          ?  x244     got  93,696 B  avg     11.2 us  max      18.0 us  total 0.003 s
+  fd 24 recvfrom  asked   65,541 B  x1       got      34 B  avg      9.0 us  max       9.0 us  total 0.000 s
+  fd 25 recvfrom  asked   65,541 B  x10251   got 21,555,309 B  avg     11.2 us  max    5011.0 us  total 0.115 s
+  fd 25 sendto    asked        9 B  x10242   got  92,178 B  avg     12.4 us  max      33.0 us  total 0.127 s
+data thread 29227: 2.474 s from its first to its last I/O call: 10.4% in I/O calls, 13.1% in waits (epoll, futex, sleep, yield), 76.5% between calls (user space, or runnable and not running)
+transfers on fd 25 split at a <= 64 B header: 6948
+     2,606 B in    15 I/O calls (? x6, 65,541 B x5, 9 B x2, 66 B x1); EAGAIN x0, waits x5;    4.765 ms,   0.183 ms of it in the I/O calls
+       122 B in     5 I/O calls (65,541 B x3, 34 B x1, 35 B x1); EAGAIN x0, waits x2;    0.280 ms,   0.071 ms of it in the I/O calls
+     4,156 B in     2 I/O calls (35 B x1, 65,541 B x1); EAGAIN x0, waits x4;    0.174 ms,   0.031 ms of it in the I/O calls
+        34 B in     2 I/O calls (9 B x1, 65,541 B x1); EAGAIN x0, waits x2;    0.096 ms,   0.024 ms of it in the I/O calls
+     4,549 B in     8 I/O calls (65,541 B x4, 66 B x3, 9 B x1); EAGAIN x0, waits x320;    7.486 ms,   0.100 ms of it in the I/O calls
+     4,219 B in     3 I/O calls (65,541 B x2, 9 B x1); EAGAIN x0, waits x4;    0.176 ms,   0.035 ms of it in the I/O calls
+  median of the middle 6946: 0.180 ms per transfer, 2 I/O calls

@@ -1,0 +1,58 @@
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ------------------
+ 31.46    0.672981      672981         1         1 rt_sigsuspend
+ 29.65    0.634183       35232        18           epoll_wait
+ 21.37    0.457187         763       599         1 futex
+ 15.30    0.327279          26     12499         5 recvfrom
+  1.18    0.025264        2807         9           munmap
+  0.46    0.009752        9751         1           accept
+  0.14    0.003034        3033         1           clock_nanosleep
+  0.10    0.002168          10       200       133 openat
+  0.06    0.001332           9       142        72 newfstatat
+  0.06    0.001306           9       131           mmap
+  0.04    0.000928          92        10         6 execve
+  0.03    0.000720           9        79           close
+  0.02    0.000379          10        35           mprotect
+  0.01    0.000251          10        24           read
+  0.01    0.000226          25         9           sendto
+  0.01    0.000183          61         3           clone
+  0.01    0.000162          11        14           epoll_ctl
+  0.01    0.000133          14         9           write
+  0.01    0.000132           8        16           pread64
+  0.01    0.000125           8        14           rt_sigprocmask
+  0.00    0.000107           7        14           rt_sigaction
+  0.00    0.000100           8        12           brk
+  0.00    0.000076          10         7           set_robust_list
+  0.00    0.000068           8         8         4 arch_prctl
+  0.00    0.000065          64         1         1 connect
+  0.00    0.000063          62         1           shutdown
+  0.00    0.000056           9         6           rseq
+  0.00    0.000053          53         1           sched_setaffinity
+  0.00    0.000053          26         2           wait4
+  0.00    0.000051          25         2           getdents64
+  0.00    0.000049          16         3           socket
+  0.00    0.000047          11         4         4 access
+  0.00    0.000035           8         4           getrandom
+  0.00    0.000034           8         4           prlimit64
+  0.00    0.000033           8         4           set_tid_address
+  0.00    0.000032          15         2           madvise
+  0.00    0.000028           9         3           setsockopt
+  0.00    0.000025          12         2         1 bind
+  0.00    0.000023          11         2           eventfd2
+  0.00    0.000022          10         2           epoll_create1
+  0.00    0.000019           9         2           sched_getaffinity
+  0.00    0.000018           9         2           timerfd_create
+  0.00    0.000016           7         2         2 clone3
+  0.00    0.000010          10         1           timer_create
+  0.00    0.000010          10         1           timerfd_settime
+  0.00    0.000009           9         1           listen
+  0.00    0.000009           9         1         1 rt_sigreturn
+  0.00    0.000009           8         1           getsockopt
+  0.00    0.000009           8         1           poll
+  0.00    0.000009           8         1           setpgid
+  0.00    0.000008           8         1           gettid
+  0.00    0.000008           8         1           lseek
+  0.00    0.000008           8         1           ioctl
+  0.00    0.000007           6         1           timer_settime
+------ ----------- ----------- --------- --------- ------------------
+100.00    2.138891         153     13915       231 total

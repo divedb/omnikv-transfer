@@ -1,0 +1,644 @@
+### ts=1796403456.507545187
+Total: 18
+TCP:   122 (estab 5, closed 110, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  12        10        2        
+INET	  12        10        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:44 lastrcv:88 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                        
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:19 bytes_acked:19 bytes_received:19 segs_out:2 segs_in:4 data_segs_out:1 data_segs_in:1 send 201649230769bps lastsnd:68 lastrcv:68 lastack:68 pacing_rate 399457523808bps delivery_rate 12483047616bps delivered:2 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                          
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f4096,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:88 lastrcv:44 lastack:88 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                        
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:88 lastrcv:44 lastack:44 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.015/0.009 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:19 bytes_acked:20 bytes_received:19 segs_out:4 segs_in:3 data_segs_out:1 data_segs_in:1 send 174762666667bps lastsnd:68 lastrcv:68 lastack:68 pacing_rate 349525333328bps delivery_rate 9039448272bps delivered:2 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.013                                                                                           
+
+### ts=1796403457.138796428
+Total: 20
+TCP:   124 (estab 7, closed 110, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:676 lastrcv:720 lastack:632 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:192 lastrcv:192 lastack:192 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                         
+0      98304      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb2626560,f172288,w102144,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.03/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:18 ssthresh:18 bytes_sent:1654784413 bytes_acked:1654718878 bytes_received:10 segs_out:50531 segs_in:24948 data_segs_out:50527 data_segs_in:2 send 314318400000bps lastrcv:552 pacing_rate 383574996608bps delivery_rate 174621333328bps delivered:50526 app_limited busy:552ms unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                                                     
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:728 lastrcv:684 lastack:728 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f142133,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:1655243112 segs_out:24954 segs_in:50544 data_segs_out:2 data_segs_in:50540 send 218453333333bps lastsnd:552 lastack:224 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3211264 rcv_ssthresh:3112347 minrtt:0.004                                                       
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:728 lastrcv:684 lastack:684 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:196 lastrcv:196 lastack:196 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                         
+
+### ts=1796403458.194417447
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:1732 lastrcv:1776 lastack:1688 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:1244 lastrcv:1244 lastack:1244 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      65536      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f999680,w69376,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:20 ssthresh:18 bytes_sent:4831773837 bytes_acked:4831708302 bytes_received:10 segs_out:146315 segs_in:72455 data_segs_out:146311 data_segs_in:2 send 337976774194bps lastrcv:1612 pacing_rate 410538318360bps delivery_rate 100743076920bps delivered:146310 app_limited busy:1612ms rwnd_limited:32ms(2.0%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                           
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:1788 lastrcv:1744 lastack:1788 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1866549,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:4832298141 segs_out:72464 segs_in:146332 data_segs_out:2 data_segs_in:146328 send 218453333333bps lastsnd:1612 lastack:396 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.999 rcv_space:3211264 rcv_ssthresh:3112347 minrtt:0.004                                                  
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:1788 lastrcv:1744 lastack:1744 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:1256 lastrcv:1256 lastack:1256 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403459.045896052
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:2584 lastrcv:2628 lastack:2540 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:2096 lastrcv:2096 lastack:2096 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      65536      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f1000960,w68096,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.033/0.005 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:20 ssthresh:18 bytes_sent:7381911277 bytes_acked:7381845742 bytes_received:10 segs_out:224177 segs_in:111218 data_segs_out:224173 data_segs_in:2 send 317493333333bps lastrcv:2472 pacing_rate 407214121456bps delivery_rate 209545600000bps delivered:224172 app_limited busy:2472ms rwnd_limited:32ms(1.3%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                         
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:2648 lastrcv:2604 lastack:2648 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1866549,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:7382435528 segs_out:111226 segs_in:224193 data_segs_out:2 data_segs_in:224189 send 218453333333bps lastsnd:2472 lastack:1256 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.999 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                   
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:2648 lastrcv:2604 lastack:2604 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:2116 lastrcv:2116 lastack:2116 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403460.113797908
+Total: 20
+TCP:   128 (estab 7, closed 114, orphaned 0, timewait 14)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:3652 lastrcv:3696 lastack:3608 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:3164 lastrcv:3164 lastack:3164 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      65536      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f1000960,w68096,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.027/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:20 ssthresh:18 bytes_sent:10584656365 bytes_acked:10584590830 bytes_received:10 segs_out:321965 segs_in:159492 data_segs_out:321961 data_segs_in:2 send 388047407407bps lastrcv:3520 pacing_rate 465656888888bps delivery_rate 209545600000bps delivered:321960 app_limited busy:3520ms rwnd_limited:32ms(0.9%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                       
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:3696 lastrcv:3652 lastack:3696 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1866549,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:10585246136 segs_out:159500 segs_in:321982 data_segs_out:2 data_segs_in:321978 send 218453333333bps lastsnd:3520 lastack:2304 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                   
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:3696 lastrcv:3652 lastack:3652 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:3164 lastrcv:3164 lastack:3164 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403461.164492460
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:4704 lastrcv:4748 lastack:4660 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:4216 lastrcv:4216 lastack:4216 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      131056     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f928784,w136176,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:40 ssthresh:18 bytes_sent:13738446045 bytes_acked:13738380510 bytes_received:10 segs_out:416998 segs_in:206274 data_segs_out:416994 data_segs_in:2 send 675953548387bps lastsnd:4 lastrcv:4580 lastack:4 pacing_rate 827834469128bps delivery_rate 209545600000bps delivered:416993 app_limited busy:4580ms rwnd_limited:64ms(1.4%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:4756 lastrcv:4712 lastack:4756 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65536  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r68096,rb6291456,t0,tb2626560,f1877504,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:13739035869 segs_out:206283 segs_in:417016 data_segs_out:2 data_segs_in:417012 send 218453333333bps lastsnd:4580 lastack:592 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                       
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:4756 lastrcv:4712 lastack:4712 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:4224 lastrcv:4224 lastack:4224 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403462.012113372
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:5552 lastrcv:5596 lastack:5508 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:5064 lastrcv:5064 lastack:5064 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      98171      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f962949,w102011,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.029/0 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:40 ssthresh:18 bytes_sent:16307392317 bytes_acked:16307326782 bytes_received:10 segs_out:495434 segs_in:245001 data_segs_out:495430 data_segs_in:2 send 722571034483bps lastrcv:5436 pacing_rate 795113739128bps delivery_rate 209545600000bps delivered:495429 app_limited busy:5432ms rwnd_limited:64ms(1.2%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                           
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:5612 lastrcv:5568 lastack:5612 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65536  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r68096,rb6291456,t0,tb2626560,f1877504,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:16307851085 segs_out:245008 segs_in:495450 data_segs_out:2 data_segs_in:495446 send 218453333333bps lastsnd:5436 lastack:1448 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                      
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:5612 lastrcv:5568 lastack:5568 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:5080 lastrcv:5080 lastack:5080 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403463.079188116
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:6620 lastrcv:6664 lastack:6576 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:6132 lastrcv:6132 lastack:6132 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      131019     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f930101,w134859,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:40 ssthresh:18 bytes_sent:19528618557 bytes_acked:19528553022 bytes_received:10 segs_out:593786 segs_in:293732 data_segs_out:593782 data_segs_in:2 send 675953548387bps lastrcv:6492 pacing_rate 824441704912bps delivery_rate 209545600000bps delivered:593781 app_limited busy:6488ms rwnd_limited:64ms(1.0%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                    
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:6668 lastrcv:6624 lastack:6668 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1878837,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:19529142861 segs_out:293741 segs_in:593804 data_segs_out:2 data_segs_in:593800 send 218453333333bps lastsnd:6492 lastack:2504 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                   
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:6668 lastrcv:6624 lastack:6624 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:6140 lastrcv:6140 lastack:6140 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403464.137346531
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q  Send-Q  Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0       0           127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:7676 lastrcv:7720 lastack:7632 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0       0           127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:7188 lastrcv:7188 lastack:7188 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0       1047728     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f1049424,w1068208,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.006 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:61 ssthresh:18 bytes_sent:22671267117 bytes_acked:22671201582 bytes_received:10 segs_out:688419 segs_in:340345 data_segs_out:688415 data_segs_in:2 send 1030829161290bps lastsnd:4 lastrcv:7548 lastack:4 pacing_rate 1072639015384bps delivery_rate 120891692304bps delivered:688414 busy:7544ms rwnd_limited:96ms(1.3%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002           
+0       0           127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:7724 lastrcv:7680 lastack:7724 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+5046272 0           127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r5225230,rb6291456,t0,tb2626560,f914674,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:22671725869 segs_out:340351 segs_in:688433 data_segs_out:2 data_segs_in:688429 send 218453333333bps lastsnd:7548 lastack:16 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.117 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                   
+0       0          172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:7724 lastrcv:7680 lastack:7680 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0       0           127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:7192 lastrcv:7192 lastack:7192 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403465.189633103
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:8728 lastrcv:8772 lastack:8684 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:8240 lastrcv:8240 lastack:8240 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      130971     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f934245,w134811,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.03/0.002 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:61 ssthresh:18 bytes_sent:25903962157 bytes_acked:25903896622 bytes_received:10 segs_out:787121 segs_in:388991 data_segs_out:787117 data_segs_in:2 send 1065190133333bps lastrcv:8608 pacing_rate 1311003241024bps delivery_rate 209545600000bps delivered:787116 app_limited busy:8604ms rwnd_limited:96ms(1.1%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                   
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:8784 lastrcv:8740 lastack:8784 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65536  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r68096,rb6291456,t0,tb2626560,f1877504,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:25904486408 segs_out:388998 segs_in:787137 data_segs_out:2 data_segs_in:787133 send 218453333333bps lastsnd:8612 lastack:1080 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                      
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:8788 lastrcv:8744 lastack:8744 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:8256 lastrcv:8256 lastack:8256 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403466.044606899
+Total: 20
+TCP:   126 (estab 7, closed 112, orphaned 0, timewait 12)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:9584 lastrcv:9628 lastack:9540 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:9096 lastrcv:9096 lastack:9096 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      65536      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f999680,w69376,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.028/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:61 ssthresh:18 bytes_sent:28521208477 bytes_acked:28521142942 bytes_received:10 segs_out:867032 segs_in:428944 data_segs_out:867028 data_segs_in:2 send 1141275142857bps lastrcv:9464 pacing_rate 1433526908408bps delivery_rate 209545600000bps delivered:867027 app_limited busy:9460ms rwnd_limited:96ms(1.0%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                      
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:9640 lastrcv:9596 lastack:9640 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+53     0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r0,rb6291456,t0,tb2626560,f1945600,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:28521667192 segs_out:428951 segs_in:867046 data_segs_out:2 data_segs_in:867042 send 218453333333bps lastsnd:9464 lastack:1932 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                       
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:9640 lastrcv:9596 lastack:9596 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:9108 lastrcv:9108 lastack:9108 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403467.108758458
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:10648 lastrcv:10692 lastack:10604 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:10160 lastrcv:10160 lastack:10160 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      98139      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f967077,w101979,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.029/0.002 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:61 ssthresh:18 bytes_sent:31704489373 bytes_acked:31704423838 bytes_received:10 segs_out:964226 segs_in:477558 data_segs_out:964222 data_segs_in:2 send 1101920827586bps lastsnd:4 lastrcv:10524 lastack:4 pacing_rate 1433526908408bps delivery_rate 209545600000bps delivered:964221 app_limited busy:10520ms rwnd_limited:96ms(0.9%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002  
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:10700 lastrcv:10656 lastack:10700 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+53     0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r1333,rb6291456,t0,tb2626560,f1944267,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:31704948125 segs_out:477565 segs_in:964240 data_segs_out:2 data_segs_in:964236 send 218453333333bps lastsnd:10524 lastack:2992 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                      
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:10700 lastrcv:10656 lastack:10656 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:10168 lastrcv:10168 lastack:10168 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403468.172171588
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:11712 lastrcv:11756 lastack:11668 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:11224 lastrcv:11224 lastack:11224 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      130811     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f934405,w134651,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.029/0.002 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:61 ssthresh:18 bytes_sent:34959204509 bytes_acked:34959138974 bytes_received:10 segs_out:1063600 segs_in:527213 data_segs_out:1063596 data_segs_in:2 send 1101920827586bps lastrcv:11584 pacing_rate 1413708564048bps delivery_rate 209545600000bps delivered:1063595 app_limited busy:11580ms rwnd_limited:96ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                   
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:11760 lastrcv:11716 lastack:11760 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+53     0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r68096,rb6291456,t0,tb2626560,f1877504,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:34959663261 segs_out:527220 segs_in:1063614 data_segs_out:2 data_segs_in:1063610 send 218453333333bps lastsnd:11584 lastack:4052 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                      
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:11760 lastrcv:11716 lastack:11716 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:11228 lastrcv:11228 lastack:11228 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403469.029812866
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:12568 lastrcv:12612 lastack:12524 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:12080 lastrcv:12080 lastack:12080 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      131019     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f934197,w134859,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.031/0 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:91 ssthresh:18 bytes_sent:37551940365 bytes_acked:37551874830 bytes_received:10 segs_out:1141556 segs_in:566069 data_segs_out:1141552 data_segs_in:2 send 1537794322581bps lastsnd:4 lastrcv:12440 lastack:4 pacing_rate 2007226273680bps delivery_rate 74837714280bps delivered:1141551 busy:12436ms rwnd_limited:128ms(1.0%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002            
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:12616 lastrcv:12572 lastack:12616 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1866549,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:37552595672 segs_out:566078 segs_in:1141575 data_segs_out:2 data_segs_in:1141571 send 218453333333bps lastsnd:12440 lastack:284 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.987 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                   
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:12616 lastrcv:12572 lastack:12572 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:12084 lastrcv:12084 lastack:12084 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403470.096135275
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:13640 lastrcv:13684 lastack:13596 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                                
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:13156 lastrcv:13156 lastack:13156 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                            
+0      98304      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f966912,w102144,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.028/0 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:91 ssthresh:18 bytes_sent:40802133517 bytes_acked:40802067982 bytes_received:10 segs_out:1240792 segs_in:615709 data_segs_out:1240788 data_segs_in:2 send 1702558000000bps lastrcv:13512 pacing_rate 2070803576464bps delivery_rate 174621333328bps delivered:1240787 app_limited busy:13508ms rwnd_limited:128ms(0.9%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002                   
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:13688 lastrcv:13644 lastack:13688 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                           
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1866549,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:40802657821 segs_out:615718 segs_in:1240810 data_segs_out:2 data_segs_in:1240806 send 218453333333bps lastsnd:13512 lastack:1356 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                   
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f4096,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.263/0.403 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592035 bytes_retrans:1730 bytes_acked:11590306 bytes_received:465677635 segs_out:145174 segs_in:567334 data_segs_out:24527 data_segs_in:559175 send 49916041bps lastsnd:13688 lastrcv:13644 lastack:13644 pacing_rate 99826560bps delivery_rate 170908744bps delivered:24528 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:13156 lastrcv:13156 lastack:13156 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                            
+
+### ts=1796403471.157974575
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1248 segs_in:1142 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:14696 lastrcv:14740 lastack:14652 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                        
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:14208 lastrcv:14208 lastack:14208 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                    
+0      98171      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f967045,w102011,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.028/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:91 ssthresh:18 bytes_sent:44090468637 bytes_acked:44090403102 bytes_received:10 segs_out:1341193 segs_in:665932 data_segs_out:1341189 data_segs_in:2 send 1702558000000bps lastrcv:14580 pacing_rate 2108975070960bps delivery_rate 174621333328bps delivered:1341188 app_limited busy:14576ms rwnd_limited:128ms(0.9%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002          
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d210) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1141 segs_in:1248 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:14756 lastrcv:14712 lastack:14756 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                   
+0      0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r0,rb6291456,t0,tb2626560,f1933312,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:44090927405 segs_out:665940 segs_in:1341208 data_segs_out:2 data_segs_in:1341204 send 218453333333bps lastsnd:14580 lastack:2424 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                  
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:348 lastrcv:348 lastack:348 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:14224 lastrcv:14224 lastack:14224 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                    
+
+### ts=1796403472.021289230
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 10)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:15560 lastrcv:15604 lastack:260 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                             
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:15072 lastrcv:15072 lastack:15072 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      98203      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f967013,w102043,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.028/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:91 ssthresh:18 bytes_sent:46640606077 bytes_acked:46640540542 bytes_received:10 segs_out:1419055 segs_in:704872 data_segs_out:1419051 data_segs_in:2 send 1702558000000bps lastrcv:15436 pacing_rate 2158715049056bps delivery_rate 174621333328bps delivered:1419050 app_limited busy:15432ms rwnd_limited:128ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002             
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:15612 lastrcv:15568 lastack:15612 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65536  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r68096,rb6291456,t0,tb2626560,f1865216,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:46641130328 segs_out:704880 segs_in:1419071 data_segs_out:2 data_segs_in:1419067 send 218453333333bps lastsnd:15436 lastack:3280 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.998 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                             
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:1204 lastrcv:1204 lastack:1204 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:15080 lastrcv:15080 lastack:15080 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403473.084095471
+Total: 20
+TCP:   127 (estab 7, closed 113, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:16624 lastrcv:16668 lastack:1324 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:16136 lastrcv:16136 lastack:16136 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      131019     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f934197,w134859,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:91 ssthresh:18 bytes_sent:49940672157 bytes_acked:49940606622 bytes_received:10 segs_out:1519815 segs_in:755258 data_segs_out:1519811 data_segs_in:2 send 1537794322581bps lastrcv:16492 pacing_rate 1981158400000bps delivery_rate 209545600000bps delivered:1519810 app_limited busy:16488ms rwnd_limited:128ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002          
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:16668 lastrcv:16624 lastack:16668 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r0,rb6291456,t0,tb2626560,f1933312,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:49941196392 segs_out:755265 segs_in:1519830 data_segs_out:2 data_segs_in:1519826 send 218453333333bps lastsnd:16492 lastack:4336 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.984 rcv_space:3342336 rcv_ssthresh:3112347 minrtt:0.004                                                 
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:2260 lastrcv:2260 lastack:2260 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:16136 lastrcv:16136 lastack:16136 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403474.141819792
+Total: 20
+TCP:   125 (estab 7, closed 111, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:17680 lastrcv:17724 lastack:2380 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:17192 lastrcv:17192 lastack:17192 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      65536      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f991488,w69376,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.033/0.003 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:137 ssthresh:18 bytes_sent:53211050397 bytes_acked:53210984862 bytes_received:10 segs_out:1619623 segs_in:804777 data_segs_out:1619619 data_segs_in:2 send 2174829333333bps lastrcv:17564 pacing_rate 2823712839344bps delivery_rate 209545600000bps delivered:1619618 app_limited busy:17560ms rwnd_limited:136ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002             
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:17740 lastrcv:17696 lastack:17740 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1981237,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:53211574685 segs_out:804785 segs_in:1619639 data_segs_out:2 data_segs_in:1619635 send 218453333333bps lastsnd:17564 lastack:592 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:4063285 rcv_ssthresh:3112347 minrtt:0.004                                                  
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:3332 lastrcv:3332 lastack:3332 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:17208 lastrcv:17208 lastack:17208 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403475.209800871
+Total: 20
+TCP:   125 (estab 7, closed 111, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:18748 lastrcv:18792 lastack:3448 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:18260 lastrcv:18260 lastack:18260 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      98219      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f971093,w102059,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.028/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:137 ssthresh:18 bytes_sent:56465962157 bytes_acked:56465896622 bytes_received:10 segs_out:1717703 segs_in:853625 data_segs_out:1717699 data_segs_in:2 send 2563191714286bps lastrcv:18620 pacing_rate 3296583410520bps delivery_rate 174621333328bps delivered:1717698 app_limited busy:18616ms rwnd_limited:172ms(0.9%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002            
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:18796 lastrcv:18752 lastack:18796 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+53     0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r1333,rb6291456,t2,tb2626560,f1891019,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:56466486392 segs_out:853632 segs_in:1717718 data_segs_out:2 data_segs_in:1717714 send 218453333333bps lastsnd:18620 lastack:400 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.999 rcv_space:4063285 rcv_ssthresh:3112347 minrtt:0.004                                            
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:4388 lastrcv:4388 lastack:4388 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:18264 lastrcv:18264 lastack:18264 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403476.054297395
+Total: 20
+TCP:   125 (estab 7, closed 111, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:19592 lastrcv:19636 lastack:4292 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:19104 lastrcv:19104 lastack:19104 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      131019     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f938293,w134859,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:137 ssthresh:18 bytes_sent:59122857757 bytes_acked:59122792222 bytes_received:10 segs_out:1798824 segs_in:893853 data_segs_out:1798820 data_segs_in:2 send 2315140903226bps lastrcv:19476 pacing_rate 2969766951720bps delivery_rate 209545600000bps delivered:1798819 app_limited busy:19472ms rwnd_limited:172ms(0.9%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002         
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:19652 lastrcv:19608 lastack:19652 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1825589,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:59123513133 segs_out:893864 segs_in:1798845 data_segs_out:2 data_segs_in:1798841 send 218453333333bps lastsnd:19476 lastack:1256 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:1 rcv_space:4063285 rcv_ssthresh:3112347 minrtt:0.004                                              
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:5244 lastrcv:5244 lastack:5244 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:19120 lastrcv:19120 lastack:19120 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403477.119774431
+Total: 20
+TCP:   125 (estab 7, closed 111, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:20660 lastrcv:20704 lastack:5360 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:20172 lastrcv:20172 lastack:20172 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      131019     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t66763,tb4194304,f938293,w134859,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.028/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:137 ssthresh:18 bytes_sent:62478301757 bytes_acked:62478236222 bytes_received:10 segs_out:1901274 segs_in:944083 data_segs_out:1901270 data_segs_in:2 send 2563191714286bps lastrcv:20544 pacing_rate 3189749688888bps delivery_rate 261932000000bps delivered:1901269 app_limited busy:20540ms rwnd_limited:172ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002     
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:20720 lastrcv:20676 lastack:20720 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65536  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r68096,rb6291456,t0,tb2626560,f1824256,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:62478760525 segs_out:944090 segs_in:1901289 data_segs_out:2 data_segs_in:1901285 send 218453333333bps lastsnd:20544 lastack:2324 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.999 rcv_space:4063285 rcv_ssthresh:3112347 minrtt:0.004                                             
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:6312 lastrcv:6312 lastack:6312 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:20188 lastrcv:20188 lastack:20188 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403478.190150999
+Total: 20
+TCP:   125 (estab 7, closed 111, orphaned 0, timewait 8)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:21728 lastrcv:21772 lastack:6428 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:21240 lastrcv:21240 lastack:21240 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      98139      127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f971173,w101979,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.028/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:137 ssthresh:18 bytes_sent:65766636877 bytes_acked:65766571342 bytes_received:10 segs_out:2001675 segs_in:993968 data_segs_out:2001671 data_segs_in:2 send 2563191714286bps lastrcv:21612 pacing_rate 3234675740840bps delivery_rate 261932000000bps delivered:2001670 app_limited busy:21608ms rwnd_limited:172ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002            
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:21788 lastrcv:21744 lastack:21788 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1825589,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:65767161128 segs_out:993976 segs_in:2001691 data_segs_out:2 data_segs_in:2001687 send 218453333333bps lastsnd:21612 lastack:3392 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.999 rcv_space:4063285 rcv_ssthresh:3112347 minrtt:0.004                                          
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:7380 lastrcv:7380 lastack:7380 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:21256 lastrcv:21256 lastack:21256 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+
+### ts=1796403479.046027946
+Total: 20
+TCP:   121 (estab 7, closed 107, orphaned 0, timewait 6)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  14        12        2        
+INET	  14        12        2        
+FRAG	  0         0         0        
+
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+0      0          127.0.0.1:55920    127.0.0.1:22    users:(("proxy",pid=1126,fd=7))
+	 skmem:(r0,rb2358342,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:208 rtt:7.586/13.409 ato:40 mss:32768 pmtu:65535 rcvmss:32768 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:163823 bytes_acked:163824 bytes_received:296722 segs_out:1249 segs_in:1143 data_segs_out:364 data_segs_in:735 send 345562879bps lastsnd:22584 lastrcv:22628 lastack:7284 pacing_rate 691125752bps delivery_rate 87381333328bps delivered:365 app_limited busy:1796ms rcv_rtt:0.196 rcv_space:65536 rcv_ssthresh:1178185 minrtt:0.003                                            
+0      0          127.0.0.1:12345    127.0.0.1:54470 users:(("nixlbench",pid=37654,fd=7))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.013/0.004 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:39 bytes_acked:39 bytes_received:75 segs_out:8 segs_in:10 data_segs_out:3 data_segs_in:5 send 201649230769bps lastsnd:22096 lastrcv:22096 lastack:22096 pacing_rate 403298461536bps delivery_rate 21845333328bps delivered:4 app_limited rcv_space:65483 rcv_ssthresh:65483 minrtt:0.012                                                                                       
+0      131056     127.0.0.1:56328    127.0.0.1:12346 users:(("nixlbench",pid=37654,fd=11))
+	 skmem:(r0,rb131072,t0,tb4194304,f936976,w136176,o0,bl1280,d0) cubic wscale:7,7 rto:204 rtt:0.031/0.001 ato:40 mss:65483 pmtu:65535 rcvmss:536 advmss:65483 cwnd:137 ssthresh:18 bytes_sent:68447453133 bytes_acked:68447387598 bytes_received:10 segs_out:2083527 segs_in:1034912 data_segs_out:2083523 data_segs_in:2 send 2315140903226bps lastrcv:22460 pacing_rate 2969766951720bps delivery_rate 261932000000bps delivered:2083522 app_limited busy:22456ms rwnd_limited:172ms(0.8%) unacked:2 rcv_space:65495 rcv_ssthresh:65495 minrtt:0.002        
+0      0          127.0.0.1:22       127.0.0.1:55920 users:(("sshd",pid=23819,fd=4))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d211) cubic wscale:7,7 rto:204 rtt:0.018/0.009 ato:40 mss:65483 pmtu:65535 rcvmss:4612 advmss:65483 cwnd:10 ssthresh:56 bytes_sent:296722 bytes_acked:296722 bytes_received:163823 segs_out:1142 segs_in:1249 data_segs_out:735 data_segs_in:364 send 291035555556bps lastsnd:22636 lastrcv:22592 lastack:22636 pacing_rate 555087682112bps delivery_rate 174621333328bps delivered:736 app_limited busy:1220ms rcv_rtt:19.336 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.005                                      
+65483  0          127.0.0.1:12346    127.0.0.1:56328 users:(("nixlbench",pid=37661,fd=11))
+	 skmem:(r66763,rb6291456,t0,tb2626560,f1825589,w0,o0,bl1333,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.007 ato:40 mss:32768 pmtu:65535 rcvmss:65483 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:10 bytes_acked:10 bytes_received:68447977421 segs_out:1034920 segs_in:2083543 data_segs_out:2 data_segs_in:2083539 send 218453333333bps lastsnd:22460 lastack:4240 pacing_rate 407213980576bps delivery_rate 65536000000bps delivered:3 app_limited rcv_rtt:0.991 rcv_space:4063285 rcv_ssthresh:3112347 minrtt:0.004                                         
+0      0         172.17.0.4:34642   10.0.2.234:7000  users:(("proxy",pid=1126,fd=6))
+	 skmem:(r0,rb6291456,t0,tb818176,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:2.242/0.343 ato:40 mss:1412 pmtu:1500 rcvmss:880 advmss:1448 cwnd:10 ssthresh:142 bytes_sent:11592102 bytes_retrans:1730 bytes_acked:11590373 bytes_received:465677702 segs_out:145177 segs_in:567337 data_segs_out:24529 data_segs_in:559177 send 50383586bps lastsnd:8228 lastrcv:8228 lastack:8228 pacing_rate 100739088bps delivery_rate 170908744bps delivered:24530 busy:18904ms retrans:0/11 dsack_dups:11 rcv_rtt:1.995 rcv_space:1162312 rcv_ssthresh:3143296 minrtt:1.984
+0      0          127.0.0.1:54470    127.0.0.1:12345 users:(("nixlbench",pid=37661,fd=6))
+	 skmem:(r0,rb131072,t0,tb2626560,f0,w0,o0,bl0,d0) cubic wscale:7,7 rto:204 rtt:0.012/0.006 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:10 ssthresh:70 bytes_sent:75 bytes_acked:76 bytes_received:39 segs_out:10 segs_in:9 data_segs_out:5 data_segs_in:3 send 218453333333bps lastsnd:22104 lastrcv:22104 lastack:22104 pacing_rate 436906666664bps delivery_rate 87381333328bps delivered:6 app_limited rcv_space:65495 rcv_ssthresh:65495 minrtt:0.003                                                                                       
+

@@ -1,0 +1,7 @@
+Using address 127.0.0.1 port 12345 for ASIO runtime
+ASIO runtime bind/listen error -- using connect() instead
+Waiting for all processes to start... (expecting 2 total: 1 initiators and 1 targets)
+All processes are ready to proceed
+omnikv worker target: 1 DRAM buffer(s) of 268435456 bytes at 0x7f0cabfff000
+omnikv worker target: serving 268435456 bytes on 127.0.0.1:12346
+omnikv worker target: data plane up, peer 'initiator'

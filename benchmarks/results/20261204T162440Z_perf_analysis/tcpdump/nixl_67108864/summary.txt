@@ -1,0 +1,36 @@
+NIXL (UCX/TCP), 67108864 B (65536 KiB) transfers, 32 timed + 1 warmup iterations
+B/W 3.766709 GB/s | Avg Lat 17816.3 us | post 17786.3 us | post->completion 29.0 us (p99 36.0 us)
+
+CPU accounting from 0.0 s of transfers (2.06 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+
+no socket snapshots (observers disabled, or the run was too short)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +51006      segments sent
+  Tcp.InSegs         +51008      segments received
+  Tcp.OutRsts        +5          resets sent
+  Tcp.EstabResets    +7          resets on established sockets
+  IpExt.InNoECTPkts                +51008
+  IpExt.InOctets                   +2217250881
+  IpExt.OutOctets                  +2217250777
+  TcpExt.DelayedACKs               +1
+  TcpExt.TCPAbortOnClose           +3
+  TcpExt.TCPAbortOnData            +2
+  TcpExt.TCPBacklogCoalesce        +13765
+  TcpExt.TCPDelivered              +34019
+  TcpExt.TCPHPAcks                 +3016
+  TcpExt.TCPHPHits                 +33949
+  TcpExt.TCPOrigDataSent           +34015
+  TcpExt.TCPPureAcks               +230
+  TcpExt.TCPRcvCoalesce            +6
+  TcpExt.TCPWantZeroWindowAdv      +1
+  cgroup cpu.stat: nr_periods +20
+  interrupts on the benchmark CPUs 4-10: LOC 1776 (53.82/iter), RES 4 (0.12/iter), CAL 62 (1.88/iter), TLB 97 (2.94/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 37470 (1135.45/iter), NET_TX 0 (0.00/iter), TIMER 764 (23.15/iter), SCHED 261 (7.91/iter)
+
+Per-iteration latency (post + post->completion), 32 iterations: min 16779 us, p1 16781, p50 17226, p90 17478, p99 29074, max 32883; mean 17815 us, stdev 2773 us
+  deciles (x p50): p10 1.00  p20 1.00  p30 1.00  p40 1.00  p50 1.00  p60 1.00  p70 1.00  p80 1.01  p90 1.01
+  worst iterations (index: us, x p50): #24: 32883 (1.9x), #23: 20596 (1.2x), #18: 17513 (1.0x), #0: 17484 (1.0x), #1: 17421 (1.0x)
+  iterations above 1.5x p50: 1 of 32, indices [24]
+  p50 / max per time-ordered bucket (us): 17484/17484 17421/17421 17227/17227 17274/17274 17218/17218 17227/17227 17158/17158 17187/17187 17186/17186 16779/16779 17190/17190 17152/17152 17164/17164 17236/17236 17132/17132 17200/17200 17201/17201 17273/17273 17513/17513 17283/17283 17284/17284 17249/17249 17328/17328 20596/20596 32883/32883 17205/17205 17320/17320 17288/17288 17226/17226 17218/17218 17202/17202 16786/16786

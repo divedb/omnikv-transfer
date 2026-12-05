@@ -47,6 +47,20 @@ engine.SubmitCpu(a, 0, b, 0, 4096).Get()  # keep a and b alive until Get()
 assert bytes(memoryview(b)) == b"\x5a" * 4096
 ```
 
+## Benchmarks
+
+### NIXLBench itself
+
+[`benchmarks/nixlbench/`](benchmarks/nixlbench/README.md) runs NIXLBench, the
+C++ benchmark that ships with NIXL, against both engines: a small patch adds
+`--worker_type omnikv`, so the same binary, benchmark loop and timers drive
+omnikv-transfer (`--worker_type omnikv`) and NIXL (`--worker_type nixl
+--backend UCX`, TCP transport). Build scripts, the sweep driver, the collected
+CSVs and the Matplotlib plots live there, together with the recorded results
+under `benchmarks/results/`. A follow-up analysis with Linux tooling of why
+the TCP backend trails UCX on large transfers, with experiments and evidence,
+is in [docs/PERF_ANALYSIS.md](docs/PERF_ANALYSIS.md).
+
 ## Layout
 
 ```
@@ -58,6 +72,9 @@ include/omnikv-transfer/
 src/         main.cpp                            # executable entry point
 python/      omnikv_transfer.cc                  # pybind11 extension module
 tests/       core/ region/ backend/ transfer/    # googletest suites, one binary per module
+benchmarks/  nixlbench/ ...                      # NIXLBench (C++) worker, env scripts, sweep driver, results,
+             nixlbench/analysis/ ...              #   and the Linux-tool performance analysis
+docs/        PERF_ANALYSIS.md                    # why the TCP backend trails UCX on large transfers
 third_party/ pybind11/ googletest/               # pinned submodules (v3.0.1 / v1.17.0)
 ```
 

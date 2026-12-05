@@ -1,0 +1,48 @@
+NIXL (UCX/TCP), 4194304 B (4096 KiB) transfers, 128 timed + 64 warmup iterations
+B/W 3.302845 GB/s | Avg Lat 1269.9 us | post 1027.9 us | post->completion 241.7 us (p99 297.0 us)
+
+CPU accounting from 1.7 s of transfers (0.75 GiB, warmup included), /proc per-thread counters
+role           tid main   cpu_ms    user     sys   on-CPU  rq-wait  slices  ctx vol ctx invol  minflt majflt
+initiator    30130 yes       570      60     510      567    125.9   29097    29092         4   65962      0
+initiator    30197             0       0       0        1      0.0     136      136         0       1      0
+initiator    30198             0       0       0        0      0.0       0        0         0       0      0
+initiator    30199             0       0       0        0      0.0       0        0         0       0      0
+target       30214 yes       710      40     670      715    342.5   74836    74672         4   66045      0
+target       30225             0       0       0        0      0.0       0        0         0       0      0
+target       30308             0       0       0        0      0.0      45       45         0       1      0
+target       30309             0       0       0        0      0.0       0        0         0       0      0
+target       30373             0       0       0        1      0.0     128      128         0       0      0
+initiator: 0.57 CPU-s (0.06 user + 0.51 sys), 0.760 CPU-s per GiB, 35% of one CPU over the run; 29228 voluntary + 4 involuntary context switches (152.2 per iteration)
+target: 0.71 CPU-s (0.04 user + 0.67 sys), 0.947 CPU-s per GiB, 43% of one CPU over the run; 74845 voluntary + 4 involuntary context switches (389.8 per iteration)
+
+no socket snapshots (observers disabled, or the run was too short)
+
+Counter changes over the whole run (control connection and the container's own traffic included)
+  Tcp.OutSegs        +15289      segments sent
+  Tcp.InSegs         +15279      segments received
+  Tcp.OutRsts        +5          resets sent
+  Tcp.EstabResets    +7          resets on established sockets
+  IpExt.InNoECTPkts                +15279
+  IpExt.InOctets                   +806135570
+  IpExt.OutOctets                  +806143942
+  TcpExt.TCPAbortOnClose           +3
+  TcpExt.TCPAbortOnData            +2
+  TcpExt.TCPBacklogCoalesce        +486
+  TcpExt.TCPDelivered              +13339
+  TcpExt.TCPHPAcks                 +633
+  TcpExt.TCPHPHits                 +13269
+  TcpExt.TCPHystartTrainCwnd       +35
+  TcpExt.TCPHystartTrainDetect     +1
+  TcpExt.TCPOrigDataSent           +13335
+  TcpExt.TCPPureAcks               +903
+  TcpExt.TCPRcvCoalesce            +14
+  TcpExt.TCPWantZeroWindowAdv      +1
+  cgroup cpu.stat: nr_periods +29, nr_throttled +10, throttled_time +37512157030
+  interrupts on the benchmark CPUs 4-10: LOC 3188 (16.60/iter), RES 12125 (63.15/iter), CAL 794 (4.14/iter), TLB 1408 (7.33/iter)
+  softirqs on the benchmark CPUs 4-10: NET_RX 15194 (79.14/iter), NET_TX 0 (0.00/iter), TIMER 1727 (8.99/iter), SCHED 1539 (8.02/iter)
+
+Per-iteration post->completion time, 128 iterations: min 188 us, p1 200, p50 243, p90 269, p99 296, max 299; mean 242 us, stdev 24 us
+  deciles (x p50): p10 0.87  p20 0.90  p30 0.94  p40 0.97  p50 1.00  p60 1.02  p70 1.05  p80 1.07  p90 1.11
+  worst iterations (index: us, x p50): #126: 299 (1.2x), #54: 297 (1.2x), #80: 295 (1.2x), #26: 293 (1.2x), #5: 292 (1.2x)
+  iterations above 1.5x p50: 0 of 128
+  p50 / max per time-ordered bucket (us): 260/292 276/292 265/267 220/235 230/254 224/235 256/293 233/247 213/221 230/255 238/262 251/268 262/283 257/297 239/253 253/262 232/256 246/272 237/278 248/254 240/295 228/270 222/239 244/258 216/230 238/267 245/282 244/249 256/261 245/269 249/259 250/299

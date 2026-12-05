@@ -1,0 +1,3 @@
+initiator pid 33398, target pid 33403
+/home/gc/omnikv-transfer/benchmarks/nixlbench/analysis/observe.sh: line 56: read: read error: 0: No such process
+both processes are gone
